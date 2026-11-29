@@ -59,7 +59,8 @@ label.f{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:6px;flex:0 0 auto}
 .b-gruen{background:var(--gruen)}.b-orange{background:var(--orange)}.b-rot{background:var(--rot)}
 .t-gruen{color:var(--gruen-t)}.t-orange{color:var(--orange-t)}.t-rot{color:var(--rot-t)}
-.legend{display:grid;gap:10px;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--dark80);padding-top:12px;border-top:1px solid var(--line)}.legend b{color:var(--dark)}
+.embed #v-home>h1,.embed #v-home>.lead,.embed .foot .own{display:none}.embed #v-home>.tabs{margin-top:4px}
 .light{display:flex;flex-direction:column;gap:9px;background:var(--dark);padding:11px;border-radius:20px;flex:0 0 auto}
 .light i{width:44px;height:44px;border-radius:50%;background:#2a2b33;display:block}
 .light.gruen i:nth-child(3){background:var(--gruen);box-shadow:0 0 22px 3px rgba(31,226,156,.6)}
@@ -149,9 +150,9 @@ details ul{padding-left:18px;font-size:14px;color:var(--grey)}
         <div class="ex" id="ex"></div>
       </div>
       <div class="legend">
-        <div><span class="dot b-gruen"></span><b>Grün:</b> In den nächsten Jahren erstmal sicher.</div>
-        <div><span class="dot b-orange"></span><b>Orange:</b> Aufpassen. KI oder der Markt verändern den Beruf bald deutlich.</div>
-        <div><span class="dot b-rot"></span><b>Rot:</b> Schwierig. Viel Automatisierung, wenig Stellen oder sehr viele Bewerber.</div>
+        <div><span class="dot b-gruen"></span><b>Grün</b> erstmal sicher</div>
+        <div><span class="dot b-orange"></span><b>Orange</b> verändert sich bald deutlich</div>
+        <div><span class="dot b-rot"></span><b>Rot</b> schwierig</div>
       </div>
     </div>
 
@@ -191,12 +192,13 @@ details ul{padding-left:18px;font-size:14px;color:var(--grey)}
 
   <div class="foot">
     <button class="lnk" type="button" style="background:none;border:0;padding:0;cursor:pointer" onclick="show('data')">Datenbasis und Methode</button>
-    · Ein Angebot von <a class="lnk" href="https://www.felize.com" target="_top">felize.com</a> · <a class="lnk" href="https://www.felize.com/datenschutzerklaerung" target="_top">Datenschutz</a>
+    <span class="own">· Ein Angebot von <a class="lnk" href="https://www.felize.com" target="_top">felize.com</a></span> · <a class="lnk" href="https://www.felize.com/datenschutzerklaerung" target="_top">Datenschutz</a>
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
+try{if(window.self!==window.top)document.documentElement.classList.add("embed")}catch(e){document.documentElement.classList.add("embed")}
 const STAND="__STAND__";
 const API=(()=>{const v="__API__";if(v!=="AUTO")return v;if(location.protocol==="file:")return "";return location.pathname.replace(/\/$/,"")+"/api"})();
 const KAT=__KAT__;
@@ -282,7 +284,7 @@ ${j.v.map((v,f)=>`<div class="fac"><div class="t"><span>${FN[f]}</span><span>${v
 <p class="muted" style="margin:10px 0 0">Die Links führen zu den Suchen der Bundesagentur für Arbeit und von studienwahl.de.</p></div>
 ${al.length?`<div class="card"><h3>Ähnliche Berufe mit besseren Aussichten</h3>${al.map(x=>`<div class="alt"><span class="dot b-${amp(x.s)}"></span><div><div class="n">${esc(x.n)}</div><p>${AMP[amp(x.s)]} · ${x.s} Punkte · ${esc(WEGK[x.w])}</p></div><button class="btn ghost sm" type="button" data-j="${x.i}">Prüfen</button></div>`).join("")}</div>`:""}
 <div class="actions"><button class="btn" type="button" id="shareBtn">Ergebnis teilen</button><button class="btn ghost" type="button" onclick="show('home')">Anderen Beruf prüfen</button></div>
-<p class="muted">Datenstand ${esc(STAND)} · <button class="lnk" type="button" style="background:none;border:0;padding:0;cursor:pointer;font-size:13px" onclick="show('data')">Wie die Bewertung entsteht</button></p></div>`;
+</div>`;
 $("v-result").querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>openJob(JOBS[+b.dataset.j]));
 $("shareBtn").onclick=()=>share(j);
 show("result",fromUrl);}
