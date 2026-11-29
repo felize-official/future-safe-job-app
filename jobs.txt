@@ -1,0 +1,507 @@
+# Name|kat|weg|ki nach konk wirt demo ein|aliase (kommagetrennt)
+# Werte 0-100, hoch = gut fuer die Zukunft: ki=wenig ersetzbar, nach=Nachfrage, konk=wenig Konkurrenz, wirt=Wirtschaft/Geopolitik, demo=Demografie, ein=Einstieg heute
+Pflegefachkraft|pf|A|85 95 90 70 95 90|Krankenschwester,Krankenpfleger,Pflegefachfrau,Pflegefachmann,Gesundheits- und Krankenpfleger
+Altenpfleger/in|pf|A|85 95 92 70 98 92|Altenpflegerin,Altenpflege
+Kinderkrankenpfleger/in|pf|A|85 88 85 70 75 85|Kinderkrankenschwester
+Pflegehelfer/in|pf|H|75 88 75 65 92 92|Pflegeassistent,Pflegeassistenz
+Pflegedienstleitung|pf|W|80 85 85 70 90 70|PDL
+Intensivpfleger/in|pf|W|85 92 90 70 90 85|Intensivpflege,Fachkrankenpfleger
+Anästhesietechnische/r Assistent/in|pf|A|78 85 82 70 85 82|ATA
+Operationstechnische/r Assistent/in|pf|A|75 85 82 70 85 82|OTA
+Hebamme / Entbindungspfleger|pf|S|90 80 75 68 55 72|Hebamme
+Notfallsanitäter/in|pf|A|85 88 80 70 82 78|Rettungsassistent
+Rettungssanitäter/in|pf|A|80 85 75 70 80 85|Sanitäter
+Heilerziehungspfleger/in|pf|A|88 88 85 68 80 88|Heilerziehungspflege
+Medizinische/r Fachangestellte/r|med|A|55 85 70 70 85 85|MFA,Arzthelferin,Arzthelfer
+Zahnmedizinische/r Fachangestellte/r|med|A|62 82 72 68 80 85|ZFA,Zahnarzthelferin
+Tiermedizinische/r Fachangestellte/r|tier|A|70 75 70 65 65 72|TFA,Tierarzthelferin
+Pharmazeutisch-kaufmännische/r Angestellte/r|med|A|40 65 65 62 70 72|PKA
+Pharmazeutisch-technische/r Assistent/in|med|A|50 78 75 62 75 80|PTA
+Apotheker/in|med|S|60 75 75 60 80 75|Apotheke
+Arzt / Ärztin (Allgemeinmedizin)|med|S|78 95 90 70 95 85|Hausarzt,Allgemeinmediziner,Arzt,Ärztin
+Facharzt / Fachärztin|med|S|75 92 85 70 92 82|Facharzt
+Chirurg/in|med|S|85 88 80 70 88 75|Chirurgie
+Radiologe / Radiologin|med|S|55 82 78 68 85 72|Radiologie
+Psychiater/in|med|S|80 92 88 68 88 80|Psychiatrie
+Zahnarzt / Zahnärztin|med|S|78 82 75 65 80 75|Zahnarzt
+Kieferorthopäde / Kieferorthopädin|med|S|75 78 75 62 70 70|Kieferorthopädie
+Tierarzt / Tierärztin|tier|S|80 85 80 65 70 78|Tierarzt,Veterinär
+Psychotherapeut/in|med|S|78 92 72 65 82 65|Psychologischer Psychotherapeut,Therapeut
+Psychologe / Psychologin|med|S|68 78 50 62 75 55|Psychologie
+Physiotherapeut/in|med|A|85 90 85 68 90 88|Krankengymnast,Physiotherapie
+Ergotherapeut/in|med|A|85 85 82 65 88 85|Ergotherapie
+Logopäde / Logopädin|med|A|78 85 82 65 85 82|Logopädie
+Podologe / Podologin|med|A|88 85 85 65 92 85|Podologie,medizinische Fußpflege
+Masseur/in und med. Bademeister/in|med|A|85 72 75 60 82 80|Masseur
+Diätassistent/in|med|A|62 65 68 60 72 68|Ernährungsberater
+Medizinisch-technische/r Radiologieassistent/in|med|A|58 85 82 68 85 82|MTR,MTRA
+Medizinisch-technische/r Laborassistent/in|med|A|45 80 78 66 80 80|MTL,MTLA,MTA
+Orthopädietechniker/in|med|A|72 80 82 65 88 80|Orthopädietechnik
+Hörakustiker/in|med|A|62 78 78 62 90 78|Hörgeräteakustiker
+Augenoptiker/in|med|A|58 72 72 60 82 75|Optiker
+Zahntechniker/in|med|A|38 60 65 58 72 65|Zahntechnik
+Medizinische/r Dokumentar/in|med|A|28 55 55 60 70 55|Medizinische Dokumentation
+Heilpraktiker/in|med|Q|62 55 40 52 65 45|Heilpraktiker
+Erzieher/in|soz|A|88 88 82 68 70 88|Erzieherin,Kita
+Kinderpfleger/in|soz|A|85 80 75 65 65 82|Kinderpflegerin
+Sozialassistent/in|soz|A|82 72 70 62 68 75|Sozialassistenz
+Sozialarbeiter/in / Sozialpädagoge / Sozialpädagogin|soz|S|80 85 75 60 75 80|Sozialarbeit,Sozialpädagogik
+Heilpädagoge / Heilpädagogin|soz|S|85 82 80 62 78 80|Heilpädagogik
+Kindheitspädagoge / Kindheitspädagogin|soz|S|85 80 75 62 65 78|Kindheitspädagogik
+Tagesmutter / Tagesvater|soz|Q|88 70 70 58 60 75|Kindertagespflege
+Jugendarbeiter/in|soz|S|82 70 68 55 62 68|Jugendarbeit
+Betreuungskraft (Alltagsbegleiter/in)|soz|H|82 82 72 62 92 88|Alltagsbegleiter,Betreuungsassistent
+Familienhelfer/in|soz|S|85 75 72 58 68 72|Familienhilfe
+Schulbegleiter/in|soz|H|80 78 70 58 65 82|Integrationshelfer,Schulassistenz
+Seelsorger/in|soz|S|85 45 55 50 55 45|Pfarrer,Pastor,Priester
+Lehrer/in (Grundschule)|bil|S|78 90 80 70 72 88|Grundschullehrer
+Lehrer/in (Gymnasium)|bil|S|72 70 55 68 70 52|Gymnasiallehrer,Lehrer
+Lehrer/in (Berufsschule)|bil|S|75 90 88 68 78 90|Berufsschullehrer
+Sonderpädagoge / Sonderpädagogin|bil|S|85 92 88 68 75 90|Förderschullehrer,Sonderpädagogik
+Lehrer/in (MINT-Fächer)|bil|S|72 90 85 70 75 88|Mathelehrer,Physiklehrer,Informatiklehrer
+Musiklehrer/in|bil|S|72 62 55 55 62 58|Musikschullehrer
+Fahrlehrer/in|bil|W|65 80 78 60 75 78|Fahrlehrer
+Dozent/in in der Erwachsenenbildung|bil|Q|55 60 50 52 62 55|Kursleiter
+Hochschullehrer/in / Professor/in|bil|S|65 58 30 58 65 30|Professor,Dozent
+Wissenschaftliche/r Mitarbeiter/in|bil|S|55 55 40 55 60 50|Doktorand,Wissenschaftler
+Nachhilfelehrer/in|bil|Q|35 50 40 50 55 60|Nachhilfe
+Sprachlehrer/in (Deutsch als Fremdsprache)|bil|S|45 65 55 55 65 60|DaF-Lehrer,DaZ
+Ausbilder/in|bil|W|72 72 70 58 75 68|Ausbilder
+Maurer/in|bau|A|72 82 85 72 82 88|Maurer
+Beton- und Stahlbetonbauer/in|bau|A|70 80 85 75 82 88|Betonbauer
+Zimmerer / Zimmerin|bau|A|72 82 82 70 80 85|Zimmermann
+Dachdecker/in|bau|A|85 88 88 72 82 90|Dachdecker
+Straßenbauer/in|bau|A|72 88 88 80 82 90|Straßenbau
+Tiefbaufacharbeiter/in|bau|A|68 82 82 80 80 88|Tiefbau
+Gleisbauer/in|bau|A|72 92 90 88 82 92|Gleisbau
+Rohrleitungsbauer/in|bau|A|72 85 85 82 80 88|Rohrleitungsbau
+Brunnenbauer/in|bau|A|75 78 85 72 78 85|Brunnenbau
+Gerüstbauer/in|bau|A|72 80 85 70 80 90|Gerüstbau
+Maler/in und Lackierer/in|bau|A|58 78 72 65 80 85|Maler,Lackierer,Anstreicher
+Stuckateur/in|bau|A|65 78 82 65 80 85|Stuckateur,Verputzer
+Trockenbaumonteur/in|bau|A|60 78 78 65 78 85|Trockenbauer,Trockenbau
+Fliesenleger/in|bau|A|70 80 82 65 82 88|Fliesenleger
+Estrichleger/in|bau|A|62 75 82 65 78 85|Estrichleger
+Bodenleger/in|bau|A|65 72 78 62 78 82|Parkettleger,Bodenleger
+Fassadenmonteur/in|bau|A|62 72 80 65 75 82|Fassadenbau
+Glaser/in|bau|A|62 72 78 62 75 80|Glaser
+Bauhelfer/in|bau|H|45 70 50 65 70 85|Bauarbeiter,Hilfsarbeiter Bau
+Polier/in|bau|W|80 85 88 72 88 80|Polier,Vorarbeiter Bau
+Bauleiter/in|bau|D|78 88 85 72 85 80|Bauleitung
+Bautechniker/in|bau|W|65 82 82 70 82 80|Bautechnik
+Bauzeichner/in|bau|A|35 60 62 62 70 62|Bauzeichnung,technischer Zeichner Bau
+Vermessungstechniker/in|bau|A|45 72 75 72 78 75|Vermessung
+Ofen- und Luftheizungsbauer/in|bau|A|70 70 80 60 78 82|Kaminbauer,Ofenbauer
+Schornsteinfeger/in|bau|A|80 75 80 62 78 80|Schornsteinfeger
+Abbruchfacharbeiter/in|bau|A|65 72 80 68 72 85|Abbruch
+Elektroniker/in für Energie- und Gebäudetechnik|ele|A|80 95 92 85 85 95|Elektriker,Elektroinstallateur,Elektroniker
+Elektroniker/in für Betriebstechnik|ele|A|72 85 85 70 82 88|Betriebselektriker
+Elektroniker/in für Automatisierungstechnik|ele|A|70 85 85 72 82 85|Automatisierungstechnik
+Elektroniker/in für Geräte und Systeme|ele|A|55 72 75 62 75 75|Geräteelektroniker
+Mechatroniker/in|ele|A|68 85 82 68 82 85|Mechatronik
+Anlagenmechaniker/in SHK|ele|A|82 95 92 82 88 95|Installateur,Heizungsbauer,Klempner,Sanitärinstallateur,SHK
+Kälteanlagenbauer/in / Mechatroniker/in für Kältetechnik|ele|A|80 92 90 82 85 92|Kältetechnik,Klimatechnik
+Solarteur/in / Photovoltaik-Monteur/in|ele|W|70 82 78 78 78 85|Solarmonteur,PV-Monteur
+Elektroanlagenmonteur/in|ele|A|72 85 85 80 80 88|Elektromonteur
+Netzmonteur/in (Freileitung, Kabel)|ele|A|78 92 90 90 85 90|Freileitungsmonteur,Kabelmonteur
+Elektrotechniker/in (Techniker)|ele|W|65 85 82 78 82 80|Elektrotechniker
+Informationselektroniker/in|ele|A|60 72 75 62 72 75|IT-Systemelektroniker
+Elektroniker/in für Informations- und Systemtechnik|ele|A|60 75 75 65 72 75|
+Fachkraft für Wasserversorgungstechnik|ele|A|72 85 88 80 85 85|Wassermeister
+Fachkraft für Abwassertechnik|ele|A|72 85 88 80 85 85|Klärwerk,Abwasser
+Kraftwerker/in|ele|W|55 65 72 68 78 65|Kraftwerk
+Industriemechaniker/in|met|A|60 72 72 55 78 75|Industriemechanik,Schlosser
+Kfz-Mechatroniker/in|met|A|68 82 75 58 78 82|Kfz-Mechaniker,Automechaniker,KFZ
+Kfz-Mechatroniker/in Nutzfahrzeugtechnik|met|A|68 85 82 62 80 85|Lkw-Mechaniker
+Karosserie- und Fahrzeugbaumechaniker/in|met|A|60 72 75 52 72 78|Karosseriebauer
+Fahrzeuglackierer/in|met|A|52 68 72 52 70 75|Autolackierer
+Zweiradmechatroniker/in|met|A|72 75 75 58 70 80|Fahrradmechaniker,Motorradmechaniker
+Land- und Baumaschinenmechatroniker/in|met|A|72 85 85 65 80 85|Landmaschinenmechaniker
+Metallbauer/in|met|A|62 75 78 60 78 80|Metallbau,Bauschlosser
+Konstruktionsmechaniker/in|met|A|58 72 75 65 75 78|Konstruktionsmechanik
+Zerspanungsmechaniker/in|met|A|40 60 65 50 70 65|CNC-Fräser,Dreher,Zerspanung
+Werkzeugmechaniker/in|met|A|42 60 68 48 70 65|Werkzeugbau
+Feinwerkmechaniker/in|met|A|48 62 70 52 72 68|Feinmechaniker
+Schweißer/in|met|Q|52 78 72 72 78 82|Schweißer
+Anlagenmechaniker/in|met|A|62 78 78 68 78 80|Anlagenmechanik
+Fluggerätmechaniker/in|met|A|68 82 75 78 78 75|Flugzeugmechaniker
+Fluggerätelektroniker/in|met|A|65 80 75 78 75 72|Flugzeugelektroniker
+Industrieelektriker/in|met|A|60 70 72 55 75 72|
+Kfz-Meister/in|met|W|72 80 80 58 80 75|Kfz-Meister
+Servicetechniker/in|met|Q|68 80 78 62 78 78|Kundendiensttechniker,Wartungstechniker
+Uhrmacher/in|met|A|65 45 70 50 55 55|Uhrmacher
+Goldschmied/in|met|A|58 45 45 48 50 45|Goldschmied,Juwelier
+Büchsenmacher/in|met|A|65 70 80 82 60 70|Büchsenmacher
+Produktionshelfer/in|pro|H|20 55 35 45 60 70|Produktionsmitarbeiter,Fabrikarbeiter,Helfer Produktion
+Maschinen- und Anlagenführer/in|pro|A|38 65 60 50 70 72|Maschinenführer,Anlagenführer
+Verfahrensmechaniker/in für Kunststoff- und Kautschuktechnik|pro|A|35 60 65 45 68 68|Kunststoff
+Chemikant/in|pro|A|38 62 70 40 72 65|Chemikant
+Produktionsfachkraft Chemie|pro|A|32 55 62 40 68 62|
+Fachkraft für Lebensmitteltechnik|pro|A|40 68 70 62 72 72|Lebensmitteltechnik
+Industriekaufmann für Produktion|pro|A|25 50 45 45 60 55|
+Papiertechnologe / Papiertechnologin|pro|A|35 55 68 45 68 62|Papiermacher
+Textil- und Modeschneider/in|pro|A|38 40 50 42 55 50|Schneider,Textil
+Holzmechaniker/in|pro|A|42 60 70 52 70 70|Holzmechanik
+Glasapparatebauer/in|pro|A|50 55 72 52 65 62|
+Oberflächenbeschichter/in|pro|A|35 58 68 48 68 65|Galvaniseur
+Gießereimechaniker/in|pro|A|35 55 70 42 70 65|Gießerei
+Industrieelektroniker/in Produktion|pro|A|45 62 68 50 70 65|
+Mikrotechnologe / Mikrotechnologin|pro|A|42 70 75 72 70 70|Mikrotechnologie,Halbleiter
+Packmitteltechnologe / Packmitteltechnologin|pro|A|32 55 65 48 65 62|
+Produktionstechnologe / Produktionstechnologin|pro|A|45 65 72 52 72 68|
+Qualitätsprüfer/in|pro|Q|28 60 55 52 68 65|Qualitätskontrolle,Qualitätssicherung
+Technische/r Produktdesigner/in|pro|A|35 58 58 50 65 60|Technischer Zeichner,Produktdesigner technisch
+Lagerist/in (Fachkraft für Lagerlogistik)|log|A|35 72 62 58 72 82|Lagerist,Lagerarbeiter,Lagerlogistik
+Fachlagerist/in|log|A|32 70 60 58 72 82|
+Lagerhelfer/in|log|H|20 60 40 55 65 80|Kommissionierer,Lagerhelfer
+Berufskraftfahrer/in (Lkw)|log|A|45 85 82 62 88 88|Lkw-Fahrer,LKW Fahrer,Fernfahrer,Kraftfahrer
+Busfahrer/in|log|A|50 88 82 68 88 90|Busfahrer,Omnibusfahrer
+Taxifahrer/in|log|Q|30 55 45 55 60 70|Taxifahrer,Uber-Fahrer
+Kurier- und Paketzusteller/in|log|H|35 72 55 60 70 88|Paketbote,Postbote,Zusteller,Kurierfahrer
+Auslieferungsfahrer/in|log|H|38 70 55 58 70 85|Lieferfahrer
+Gabelstaplerfahrer/in|log|H|30 70 55 55 68 82|Staplerfahrer
+Disponent/in|log|A|40 72 65 58 72 70|Disposition,Fuhrparkleiter
+Kaufmann / Kauffrau für Spedition und Logistikdienstleistung|log|A|32 68 62 55 70 70|Speditionskaufmann,Speditionskauffrau
+Fachkraft für Kurier-, Express- und Postdienstleistungen|log|A|35 68 58 58 68 80|
+Umzugshelfer/in / Möbelpacker/in|log|H|58 60 55 55 65 82|Möbelpacker
+Logistikmeister/in / Fachwirt/in Logistik|log|W|48 72 70 58 75 68|Logistikleiter,Logistikmeister
+Lokführer/in (Eisenbahner/in im Betriebsdienst)|fahrz|A|60 92 88 85 90 92|Lokführer,Triebfahrzeugführer,Zugführer
+Fahrdienstleiter/in|fahrz|A|55 88 85 85 88 85|Stellwerk
+Zugbegleiter/in|fahrz|A|52 78 72 72 78 82|Schaffner,Zugbegleiter
+Straßenbahnfahrer/in|fahrz|Q|50 85 80 75 85 88|Tramfahrer
+Pilot/in|fahrz|S|55 62 45 50 70 40|Pilot,Verkehrspilot,Flugkapitän
+Fluglotse / Fluglotsin|fahrz|A|52 82 72 72 82 50|Fluglotse,Flugverkehrslotse
+Flugbegleiter/in|fahrz|A|55 62 45 52 62 62|Stewardess,Steward,Flugbegleiter
+Kapitän/in / Nautische/r Offizier/in|fahrz|S|55 72 75 62 78 65|Kapitän,Schiffsoffizier
+Binnenschiffer/in|fahrz|A|52 72 80 55 82 78|Binnenschiffer
+Schiffsmechaniker/in|fahrz|A|60 75 80 62 80 78|Matrose
+Hafenarbeiter/in|log|Q|30 60 60 52 65 70|Hafenarbeiter
+Softwareentwickler/in|it|D|30 55 30 50 60 32|Programmierer,Softwareentwickler,Software Engineer,Entwickler,Coder,Developer
+Fachinformatiker/in Anwendungsentwicklung|it|A|30 55 35 50 60 40|Anwendungsentwickler
+Fachinformatiker/in Systemintegration|it|A|52 72 60 60 68 62|Systemintegration,Admin
+Fachinformatiker/in Daten- und Prozessanalyse|it|A|28 55 50 52 60 45|
+Fachinformatiker/in Digitale Vernetzung|it|A|52 70 65 62 68 62|Netzwerktechniker
+IT-Sicherheitsexperte / IT-Sicherheitsexpertin|it|S|60 88 78 85 72 65|Cyber Security,IT-Security,Informationssicherheit
+IT-Systemadministrator/in|it|A|50 70 60 60 68 60|Systemadministrator,Administrator
+Cloud-Engineer|it|S|45 72 58 62 65 52|DevOps,Cloud
+Data Scientist|it|S|35 60 40 52 60 35|Data Science,Datenanalyst
+Datenanalyst/in|it|S|28 52 40 50 58 38|Data Analyst,Datenanalyse
+KI-Ingenieur/in / Machine-Learning-Engineer|it|S|48 75 50 65 62 42|KI-Entwickler,Machine Learning,AI Engineer
+Webentwickler/in|it|Q|20 42 22 45 55 30|Webdesigner,Frontend-Entwickler,Webentwicklung
+App-Entwickler/in|it|Q|25 45 28 45 55 32|App Developer
+IT-Support / Helpdesk-Mitarbeiter/in|it|Q|18 45 35 45 55 48|Helpdesk,Support,IT-Support
+IT-Projektmanager/in|it|S|50 62 50 52 65 45|IT-Projektleiter,Scrum Master
+SAP-Berater/in|it|S|40 65 55 52 65 50|SAP-Consultant,IT-Berater
+Wirtschaftsinformatiker/in|it|S|40 65 50 55 65 50|Wirtschaftsinformatik
+Informatiker/in|it|S|40 62 40 55 62 42|Informatik
+Spieleentwickler/in|it|S|30 35 20 40 50 22|Game Developer,Spieleentwicklung
+Kaufmann / Kauffrau für IT-System-Management|it|A|35 58 52 52 62 55|IT-Systemkaufmann
+UX-Designer/in|it|S|32 48 35 45 55 32|UX,UI-Designer
+Testingenieur/in / Softwaretester/in|it|Q|22 45 40 45 55 40|Softwaretester,QA
+Datenbankadministrator/in|it|S|35 55 55 52 62 48|Datenbank
+Maschinenbauingenieur/in|ing|S|52 60 52 45 75 52|Maschinenbau,Maschinenbauer Ingenieur
+Elektroingenieur/in|ing|S|58 82 78 78 80 72|Elektrotechnik,Elektroingenieur
+Bauingenieur/in|ing|S|60 88 85 80 85 82|Bauingenieur,Statiker
+Architekt/in|ing|S|52 65 50 60 70 52|Architekt,Architektur
+Wirtschaftsingenieur/in|ing|S|45 62 52 52 68 52|Wirtschaftsingenieurwesen
+Verfahrensingenieur/in|ing|S|50 62 65 50 70 58|Verfahrenstechnik,Chemieingenieur
+Fahrzeugtechnik-Ingenieur/in|ing|S|45 45 48 32 65 40|Automobilingenieur,Fahrzeugtechnik
+Luft- und Raumfahrtingenieur/in|ing|S|52 68 55 80 68 52|Luftfahrtingenieur,Raumfahrt
+Energietechnik-Ingenieur/in|ing|S|60 88 80 85 80 75|Energietechnik,Energieingenieur
+Umweltingenieur/in|ing|S|55 70 62 62 70 62|Umwelttechnik
+Versorgungsingenieur/in (TGA)|ing|S|62 90 88 80 85 85|TGA-Planer,Gebäudetechnik Ingenieur
+Vermessungsingenieur/in|ing|S|50 78 80 75 80 75|Geodät
+Stadtplaner/in|ing|S|58 65 55 62 70 55|Raumplaner,Stadtplanung
+Projektingenieur/in|ing|S|52 65 60 58 72 55|
+Konstrukteur/in|ing|S|35 52 55 45 70 48|Konstruktion,CAD-Konstrukteur
+Maschinenbautechniker/in|ing|W|42 55 60 45 72 55|Techniker Maschinenbau
+Mechatronik-Ingenieur/in|ing|S|50 68 62 58 72 58|
+Ingenieur/in Medizintechnik|ing|S|55 75 68 70 75 62|Medizintechnik
+Ingenieur/in Verteidigungstechnik|ing|S|58 90 80 95 72 72|Rüstung,Wehrtechnik
+Chemiker/in|nat|S|48 52 50 38 65 45|Chemie
+Biologe / Biologin|nat|S|52 45 35 50 60 35|Biologie
+Physiker/in|nat|S|52 62 58 62 68 55|Physik
+Mathematiker/in|nat|S|50 65 60 58 68 58|Mathematik
+Biotechnologe / Biotechnologin|nat|S|48 62 52 62 65 48|Biotechnologie
+Chemielaborant/in|nat|A|35 58 65 40 70 62|Laborant,Chemielaborant
+Biologielaborant/in|nat|A|38 60 62 55 68 62|Biologielaborant
+Pharmakant/in|nat|A|40 72 75 70 72 75|Pharmakant
+Lebensmittelchemiker/in|nat|S|45 62 62 58 68 58|
+Geologe / Geologin|nat|S|55 62 62 65 68 55|Geologie
+Meteorologe / Meteorologin|nat|S|40 48 45 55 60 40|Meteorologie
+Umweltwissenschaftler/in|nat|S|50 52 40 52 60 40|Umweltwissenschaften
+Agrarwissenschaftler/in|nat|S|50 55 55 50 65 52|Agrarwissenschaften
+Physiklaborant/in|nat|A|38 58 68 52 68 62|
+Werkstoffprüfer/in|nat|A|38 62 70 55 70 65|Materialprüfer
+Kaufmann / Kauffrau für Büromanagement|buero|A|25 60 40 48 65 62|Bürokaufmann,Bürokauffrau,Büromanagement,Bürokraft
+Sekretär/in / Assistent/in der Geschäftsführung|buero|Q|28 55 42 48 62 55|Sekretärin,Assistenz,Office Manager
+Sachbearbeiter/in|buero|Q|22 52 35 45 62 50|Sachbearbeitung
+Industriekaufmann / Industriekauffrau|buero|A|25 52 35 42 62 52|Industriekaufmann,Industriekauffrau
+Kaufmann / Kauffrau für Groß- und Außenhandelsmanagement|buero|A|28 55 42 45 62 58|Großhandelskaufmann
+Personalsachbearbeiter/in|buero|Q|30 55 45 45 62 50|Personalreferent,HR
+Personalreferent/in / HR-Manager/in|buero|S|42 55 35 45 62 42|HR Manager,Personalleiter
+Lohn- und Gehaltsbuchhalter/in|buero|W|28 62 55 50 70 58|Lohnbuchhalter,Entgeltabrechnung
+Einkäufer/in|buero|Q|40 60 55 52 65 55|Einkauf,Purchasing
+Rezeptionist/in / Empfangskraft|buero|Q|35 55 45 50 60 65|Empfang,Rezeption
+Call-Center-Agent/in|buero|H|12 40 30 42 50 60|Callcenter,Telefonist
+Kundenberater/in (Kundenservice)|buero|Q|20 48 35 45 55 55|Kundenservice,Customer Service
+Datenerfasser/in|buero|H|8 25 20 40 45 35|Dateneingabe,Datenerfassung
+Kaufmann / Kauffrau im Gesundheitswesen|buero|A|35 70 62 62 80 70|
+Kaufmann / Kauffrau für Dialogmarketing|buero|A|15 40 35 42 50 50|
+Kaufmann / Kauffrau für Marketingkommunikation|mkt|A|25 45 35 40 55 45|Werbekaufmann
+Kaufmann / Kauffrau für Versicherungen und Finanzanlagen|fin|A|28 50 45 45 60 52|Versicherungskaufmann,Versicherungskauffrau
+Bankkaufmann / Bankkauffrau|fin|A|25 48 45 45 60 52|Bankkaufmann,Bankkauffrau,Bankangestellter
+Steuerfachangestellte/r|fin|A|30 78 65 62 78 75|Steuerfachangestellter,Steuerfachgehilfe
+Steuerberater/in|fin|W|58 85 82 65 85 70|Steuerberater
+Buchhalter/in|fin|W|20 55 45 48 68 50|Buchhaltung,Finanzbuchhalter
+Bilanzbuchhalter/in|fin|W|35 65 62 50 72 60|Bilanzbuchhaltung
+Controller/in|fin|S|35 60 52 48 68 50|Controlling
+Wirtschaftsprüfer/in|fin|W|52 70 70 55 75 50|Wirtschaftsprüfung,Prüfer
+Finanzberater/in / Anlageberater/in|fin|Q|35 45 40 45 62 45|Finanzberater,Anlageberater,Vermögensberater
+Versicherungsvertreter/in|fin|Q|35 45 45 45 60 55|Versicherungsmakler
+Investmentbanker/in|fin|S|40 45 30 45 58 25|Investment Banking
+Aktuar/in|fin|S|38 70 68 55 70 60|Versicherungsmathematiker
+Kreditsachbearbeiter/in|fin|Q|15 40 40 42 55 42|
+Finanzbeamter / Finanzbeamtin|oed|D|35 78 72 65 85 78|Finanzwirt,Finanzamt
+Rechtsanwalt / Rechtsanwältin|recht|S|55 65 45 55 68 48|Anwalt,Anwältin,Jurist,Rechtsanwalt
+Richter/in / Staatsanwalt / Staatsanwältin|recht|S|72 85 70 65 85 60|Richter,Staatsanwalt
+Notar/in|recht|S|62 75 75 60 78 45|Notar
+Rechtsanwaltsfachangestellte/r|recht|A|25 62 55 52 68 65|ReFa,Anwaltsgehilfin
+Notarfachangestellte/r|recht|A|28 65 65 52 70 68|
+Justizfachangestellte/r|recht|A|35 75 72 62 82 75|Justizangestellter
+Rechtspfleger/in|recht|D|45 82 78 62 85 75|Rechtspfleger
+Justizvollzugsbeamter / Justizvollzugsbeamtin|sich|A|80 85 82 68 82 85|Justizvollzug,Gefängniswärter,JVA
+Wirtschaftsjurist/in|recht|S|42 58 45 52 62 45|Wirtschaftsrecht
+Datenschutzbeauftragte/r|recht|W|45 72 60 62 65 55|Datenschutz
+Verkäufer/in|handel|A|30 62 45 52 62 80|Verkäufer,Verkäuferin,Verkauf
+Kaufmann / Kauffrau im Einzelhandel|handel|A|30 62 45 50 62 78|Einzelhandelskaufmann,Einzelhandelskauffrau
+Kassierer/in|handel|H|12 40 30 48 50 70|Kassierer,Kassiererin
+Fachverkäufer/in im Lebensmittelhandwerk|handel|A|45 72 65 58 68 85|Bäckereiverkäuferin,Fleischereifachverkäufer
+Filialleiter/in|handel|W|50 65 55 50 68 60|Marktleiter,Filialleitung
+Handelsfachwirt/in|handel|W|45 62 55 50 68 60|
+Kaufmann / Kauffrau im E-Commerce|handel|A|25 50 40 48 58 52|E-Commerce
+Automobilkaufmann / Automobilkauffrau|handel|A|32 50 50 42 60 55|Autoverkäufer
+Immobilienkaufmann / Immobilienkauffrau|handel|A|35 52 45 45 65 52|Immobilienmakler,Makler
+Verkaufsberater/in (Möbel, Technik, Mode)|handel|Q|35 50 45 45 58 65|Fachberater
+Florist/in|handel|A|62 55 55 45 58 65|Floristin,Blumenbinder
+Buchhändler/in|handel|A|45 40 45 42 52 50|Buchhandel
+Drogist/in|handel|A|40 60 55 55 65 70|Drogerie
+Tankwart/in / Tankstellenmitarbeiter/in|handel|H|30 45 45 45 52 70|Tankstelle
+Regalauffüller/in|handel|H|22 50 35 48 55 75|Warenverräumer
+Außendienstmitarbeiter/in|mkt|Q|48 62 55 50 65 58|Vertriebsaußendienst,Handelsvertreter,Außendienst
+Vertriebsmitarbeiter/in (Innendienst)|mkt|Q|25 52 42 45 60 52|Vertrieb Innendienst,Inside Sales
+Key-Account-Manager/in|mkt|S|50 62 55 50 65 48|Key Account
+Marketingmanager/in|mkt|S|30 45 25 40 55 30|Marketing,Marketing Manager
+Online-Marketing-Manager/in|mkt|S|22 45 28 40 55 32|Online Marketing,SEO,Performance Marketing
+Social-Media-Manager/in|mkt|Q|22 45 22 42 50 38|Social Media
+PR-Referent/in / Pressesprecher/in|mkt|S|35 45 30 45 55 32|Public Relations,PR,Pressesprecher
+Content-Creator/in / Influencer/in|medien|Q|25 40 10 40 45 15|Influencer,YouTuber,Content Creator,Streamer
+Eventmanager/in|mkt|S|55 58 40 45 58 50|Eventmanagement,Veranstaltungskaufmann
+Kaufmann / Kauffrau für Tourismus und Freizeit|gast|A|30 52 45 50 60 55|Reiseverkehrskaufmann,Reisebüro
+Marktforscher/in|mkt|S|20 38 35 40 52 32|Marktforschung
+Werbetexter/in / Copywriter|medien|Q|12 30 20 38 45 20|Texter,Copywriter
+Grafikdesigner/in|medien|S|18 35 15 40 48 25|Grafiker,Grafikdesigner,Kommunikationsdesigner
+Mediengestalter/in Digital und Print|medien|A|18 38 25 40 50 35|Mediengestalter
+Mediengestalter/in Bild und Ton|medien|A|35 48 30 45 52 40|Cutter,Videoeditor
+Fotograf/in|medien|A|30 35 18 40 45 30|Fotograf
+Journalist/in / Redakteur/in|medien|S|35 35 22 40 50 25|Journalist,Redakteur
+Übersetzer/in / Dolmetscher/in|medien|S|10 30 30 40 50 25|Übersetzer,Dolmetscher
+Schauspieler/in|medien|S|58 30 5 40 45 8|Schauspieler
+Musiker/in|medien|S|42 30 8 40 45 10|Musiker,Sänger,Musikproduzent
+Tontechniker/in|medien|A|52 52 40 45 55 45|Tonmeister,Tontechnik
+Veranstaltungstechniker/in|medien|A|72 70 72 50 72 78|Fachkraft für Veranstaltungstechnik,Lichttechniker,Bühnentechniker
+Illustrator/in|medien|S|15 28 12 38 45 18|Zeichner,Illustration
+Autor/in / Schriftsteller/in|medien|Q|28 25 8 38 45 8|Schriftsteller,Autor
+Bibliothekar/in|medien|S|35 45 45 50 60 45|Bibliothek
+Fachangestellte/r für Medien- und Informationsdienste|medien|A|28 45 50 50 58 50|FaMI
+Museumspädagoge / Museumspädagogin|medien|S|60 38 30 45 55 30|Museum
+Innenarchitekt/in|medien|S|42 50 35 45 58 38|Innenarchitektur
+Modedesigner/in|medien|S|35 30 12 38 45 15|Modedesign
+Mode- und Maßschneider/in|medien|A|62 45 55 45 52 55|Maßschneider,Änderungsschneider
+Tänzer/in|medien|S|70 28 10 38 45 12|Tänzer,Tanz
+Regisseur/in|medien|S|55 30 10 40 48 12|Regie
+Kunsthistoriker/in|medien|S|45 28 20 40 50 18|Kunstgeschichte
+Polizist/in|sich|D|75 90 82 80 85 85|Polizeibeamter,Polizei,Polizistin,Kommissar
+Soldat/in|sich|Q|65 92 85 95 78 92|Bundeswehr,Soldat,Zeitsoldat
+Offizier/in|sich|S|70 90 80 95 78 85|Bundeswehr Offizier
+Feuerwehrmann / Feuerwehrfrau|sich|A|88 85 75 72 82 75|Feuerwehr,Berufsfeuerwehr
+Sicherheitsmitarbeiter/in (Wachschutz)|sich|Q|42 70 55 72 70 85|Security,Wachmann,Sicherheitsdienst,Türsteher
+Fachkraft für Schutz und Sicherheit|sich|A|50 75 65 75 72 80|Sicherheitsfachkraft
+Detektiv/in|sich|Q|50 40 45 50 55 45|Detektiv
+Zoll-Beamter / Zoll-Beamtin|sich|D|60 85 80 78 85 80|Zoll,Zöllner
+Ordnungsamt-Mitarbeiter/in|oed|Q|60 70 70 60 75 72|Ordnungsamt,Politesse
+Verwaltungsfachangestellte/r|oed|A|35 75 65 62 85 75|Verwaltungsangestellter,Verwaltungsfachangestellte
+Beamter / Beamtin im gehobenen Verwaltungsdienst|oed|D|42 80 70 62 88 75|Verwaltungsbeamter,Inspektor
+Beamter / Beamtin im mittleren Dienst|oed|A|35 75 65 62 85 75|
+Sozialversicherungsfachangestellte/r|oed|A|30 70 62 60 80 70|Krankenkasse
+Arbeitsvermittler/in|oed|S|45 62 55 55 70 55|Jobcenter,Berufsberater
+Standesbeamter / Standesbeamtin|oed|W|45 65 70 58 75 60|Standesamt
+Diplomat/in|oed|S|72 55 25 65 62 15|Auswärtiger Dienst
+Politikwissenschaftler/in|oed|S|35 35 20 45 50 22|Politikwissenschaft
+Gärtner/in (Garten- und Landschaftsbau)|gruen|A|72 85 85 72 80 88|Landschaftsgärtner,Gärtner,GaLaBau
+Gärtner/in (Zierpflanzenbau)|gruen|A|50 55 65 50 65 70|Zierpflanzengärtner
+Gärtner/in (Baumschule)|gruen|A|55 60 70 52 68 72|Baumschule
+Gärtner/in (Gemüsebau)|gruen|A|48 55 68 52 65 72|Gemüsebau
+Gärtner/in (Obstbau)|gruen|A|50 55 70 52 65 72|Obstbau
+Friedhofsgärtner/in|gruen|A|68 55 70 50 70 70|
+Baumpfleger/in|gruen|W|85 82 82 70 78 82|Baumpfleger,Arborist,Baumkletterer
+Landwirt/in|gruen|A|55 55 72 45 70 65|Landwirt,Bauer,Bäuerin
+Forstwirt/in|gruen|A|72 72 75 62 72 75|Forstwirt,Waldarbeiter
+Förster/in|gruen|S|72 58 45 58 68 45|Förster,Forst
+Winzer/in|gruen|A|60 52 62 45 62 62|Winzer,Weinbau
+Fachkraft Agrarservice|gruen|A|55 70 75 55 70 75|Lohnunternehmer
+Pferdewirt/in|tier|A|72 55 55 45 55 62|Pferdewirt,Bereiter
+Tierpfleger/in|tier|A|72 55 35 48 55 45|Tierpfleger,Zoo
+Tierpfleger/in im Tierheim|tier|A|75 55 45 45 55 55|Tierheim
+Hundetrainer/in|tier|Q|78 55 40 45 55 52|Hundetrainer,Hundeschule
+Tierphysiotherapeut/in|tier|Q|80 55 45 45 55 50|
+Fischwirt/in|tier|A|50 45 70 42 62 62|Fischer
+Tierwirt/in|tier|A|50 55 72 42 65 68|Tierwirt
+Hufschmied/in|tier|A|88 68 80 48 70 72|Hufbeschlagschmied
+Imker/in|tier|Q|65 40 55 42 55 45|Imker
+Gebäudereiniger/in|dienst|A|48 75 65 58 72 85|Gebäudereinigung,Reinigungskraft,Putzkraft
+Reinigungskraft|dienst|H|38 72 45 55 68 90|Raumpflegerin,Putzfrau,Reinigungshilfe
+Hausmeister/in|dienst|Q|65 72 62 55 75 72|Hausmeister,Haustechniker,Facility Manager
+Hauswirtschafter/in|dienst|A|62 70 68 55 82 78|Hauswirtschaft
+Haushaltshilfe|dienst|H|55 68 50 52 80 85|Haushälterin
+Textilreiniger/in|dienst|A|35 48 60 45 58 65|Wäscherei,Reinigung
+Schädlingsbekämpfer/in|dienst|A|78 72 78 55 68 75|Kammerjäger
+Fachkraft für Kreislauf- und Abfallwirtschaft|dienst|A|55 72 75 62 72 78|Müllabfuhr,Müllwerker,Entsorgung
+Straßenreiniger/in|dienst|H|42 62 55 55 65 78|Stadtreinigung
+Bestatter/in|dienst|A|78 72 75 55 85 70|Bestattungsfachkraft,Bestatter
+Friseur/in|koerper|A|85 72 60 52 65 80|Friseur,Friseurin,Frisör
+Kosmetiker/in|koerper|A|75 62 50 48 62 65|Kosmetikerin
+Nageldesigner/in|koerper|Q|70 52 40 45 55 65|Nagelstudio
+Maskenbildner/in|koerper|A|70 40 35 42 50 35|Maskenbild,Visagist
+Tätowierer/in|koerper|Q|72 50 35 45 50 40|Tattoo
+Fitnesstrainer/in|sport|Q|55 62 40 48 62 62|Fitnesstrainer,Personal Trainer,Trainer
+Sport- und Fitnesskaufmann / -kauffrau|sport|A|42 55 48 45 60 62|Sport- und Fitnesskaufmann
+Sportlehrer/in|sport|S|75 62 50 55 62 52|Sportlehrer
+Sportwissenschaftler/in|sport|S|52 45 30 45 58 35|Sportwissenschaft
+Profisportler/in|sport|Q|88 20 3 45 40 3|Fußballprofi,Profifußballer,Sportler
+Bademeister/in (Fachangestellte/r für Bäderbetriebe)|sport|A|72 85 85 58 75 88|Bademeister,Rettungsschwimmer
+Skilehrer/in / Bergführer/in|sport|Q|82 50 40 48 55 45|Bergführer,Skilehrer
+Yogalehrer/in|sport|Q|65 45 30 45 58 45|Yoga
+Koch / Köchin|gast|A|62 85 75 55 70 92|Koch,Köchin,Küchenchef
+Beikoch / Küchenhilfe|gast|H|40 75 55 52 65 90|Küchenhilfe,Spülkraft
+Restaurantfachmann / Restaurantfachfrau|gast|A|55 78 70 52 65 88|Kellner,Kellnerin,Servicekraft,Fachkraft für Gastronomie
+Hotelfachmann / Hotelfachfrau|gast|A|48 70 62 52 65 82|Hotelfachfrau,Rezeptionist Hotel
+Barkeeper/in|gast|Q|60 60 50 50 60 75|Barkeeper,Bartender
+Systemgastronom/in|gast|A|28 62 50 50 60 75|Systemgastronomie,McDonalds
+Kaufmann / Kauffrau für Hotelmanagement|gast|A|38 62 55 52 62 65|Hotelmanagement
+Hotelmanager/in|gast|S|52 58 45 50 62 45|Hoteldirektor
+Reiseleiter/in / Gästeführer/in|gast|Q|58 50 42 50 58 52|Reiseleiter,Stadtführer
+Sommelier / Sommelière|gast|W|62 50 55 48 55 50|Sommelier
+Catering-Mitarbeiter/in|gast|H|45 62 50 50 60 80|Catering
+Bäcker/in|lm|A|58 80 82 55 72 88|Bäcker,Bäckerin
+Konditor/in|lm|A|62 70 65 52 65 75|Konditor,Konditorin,Patissier
+Fleischer/in / Metzger/in|lm|A|55 80 85 52 72 88|Metzger,Fleischer,Schlachter
+Brauer/in und Mälzer/in|lm|A|42 55 62 45 62 62|Brauer,Bierbrauer
+Müller/in (Verfahrenstechnologe Mühlenwirtschaft)|lm|A|35 55 75 48 68 70|Müller
+Milchtechnologe / Milchtechnologin|lm|A|35 58 75 50 68 70|Molkerei
+Süßwarentechnologe / Süßwarentechnologin|lm|A|32 52 68 45 62 65|
+Speiseeishersteller/in|lm|Q|55 45 55 45 55 55|Eisdiele
+Tischler/in / Schreiner/in|bau|A|62 72 70 58 75 78|Tischler,Schreiner
+Parkettleger/in|bau|A|65 70 80 60 78 82|Parkett
+Raumausstatter/in|bau|A|65 62 72 52 70 72|Raumausstatter,Polsterer
+Rollladen- und Sonnenschutzmechatroniker/in|bau|A|62 70 80 58 75 80|Rollladenbauer
+Steinmetz/in|bau|A|55 55 70 50 65 68|Steinmetz,Steinbildhauer
+Klempner/in (Spengler/in)|bau|A|80 82 85 70 80 85|Spengler,Bauklempner
+Kanalbauer/in|bau|A|70 82 85 78 80 88|Kanalbau
+Holz- und Bautenschützer/in|bau|A|65 68 80 58 72 80|Bautenschutz
+Isolierer/in (Wärme-, Kälte-, Schallschutz)|bau|A|65 78 85 68 78 85|Isolierer
+Baugeräteführer/in|bau|A|55 82 82 75 82 85|Baggerfahrer,Kranführer,Baumaschinenführer
+Kranführer/in|bau|Q|50 78 80 72 82 82|Turmdrehkran
+Sprengmeister/in|bau|W|72 62 82 65 70 65|Sprengtechnik
+Orgelbauer/in / Instrumentenbauer/in|medien|A|72 35 60 42 55 45|Geigenbauer,Klavierbauer,Instrumentenbau
+Buchbinder/in|medien|A|35 30 55 40 50 45|Buchbinderei
+Drucker/in (Medientechnologe Druck)|medien|A|22 38 50 38 52 50|Drucker
+Werbetechniker/in (Schilder- und Lichtreklamehersteller)|medien|A|42 50 62 45 58 62|Schildermacher
+Vergolder/in / Restaurator/in im Handwerk|medien|A|72 35 55 42 52 40|Restaurator
+Kaufmann / Kauffrau für Büromanagement im öffentlichen Dienst|oed|A|30 72 62 62 82 72|
+Geschäftsführer/in|wirt|Q|65 62 40 50 72 25|CEO,Geschäftsführer,Unternehmer
+Unternehmensberater/in|wirt|S|35 50 30 45 60 35|Consultant,Berater,Unternehmensberatung
+Projektmanager/in|wirt|S|48 60 45 50 65 45|Projektleiter,Projektmanagement
+Betriebswirt/in (BWL)|wirt|S|30 50 25 45 62 38|BWL,Betriebswirt,Kaufmann
+Volkswirt/in|wirt|S|35 45 35 45 60 38|VWL,Ökonom
+Produktmanager/in|wirt|S|42 55 40 48 62 40|Product Owner,Produktmanagement
+Teamleiter/in|wirt|W|58 62 50 50 68 50|Teamleitung,Abteilungsleiter
+Qualitätsmanager/in|wirt|S|42 62 55 52 68 52|Qualitätsmanagement,QM
+Nachhaltigkeitsmanager/in|wirt|S|45 55 40 50 60 40|CSR,ESG,Nachhaltigkeit
+Supply-Chain-Manager/in|wirt|S|42 62 52 55 65 50|Lieferkette,Logistikmanager
+Fachkraft für Arbeitssicherheit|wirt|W|62 75 75 62 78 68|Arbeitsschutz,SiFa
+Immobilienverwalter/in / Hausverwalter/in|wirt|W|38 70 62 55 75 65|Hausverwaltung,Immobilienverwaltung
+Gutachter/in / Sachverständige/r|wirt|W|55 72 70 60 78 55|Sachverständiger,Kfz-Gutachter
+Personalvermittler/in / Recruiter/in|wirt|Q|25 42 35 40 55 40|Recruiter,Headhunter
+Coach / Berater/in für Persönlichkeitsentwicklung|wirt|Q|45 40 15 40 55 25|Coach,Lifecoach
+Existenzgründer/in / Selbstständige/r|wirt|Q|55 50 35 45 62 45|Selbstständig,Gründer
+Lehrer/in (Sekundarstufe I, Real-/Gesamtschule)|bil|S|74 85 75 68 72 82|Realschullehrer,Gesamtschullehrer,Sekundarschullehrer
+Kita-Leiter/in|soz|W|82 85 82 65 70 78|Kitaleitung
+Pflegepädagoge / Pflegepädagogin|pf|S|72 85 82 68 88 82|Lehrer Pflege
+Krankenhausmanager/in|wirt|S|52 68 55 62 82 48|Klinikmanager
+Gesundheitsmanager/in|wirt|S|42 55 40 58 72 40|Gesundheitsmanagement
+Ernährungswissenschaftler/in|nat|S|45 45 30 50 62 32|Ökotrophologe,Ernährungswissenschaft
+Pharmareferent/in|med|W|35 42 45 52 62 40|Pharmavertreter
+Medizinische/r Technologe / Technologin Funktionsdiagnostik|med|A|55 78 80 66 82 78|MTF
+Sterilgutassistent/in|med|Q|50 75 72 65 80 82|Sterilisation
+Zahnmedizinische/r Prophylaxeassistent/in|med|W|70 78 75 62 78 78|ZMP,Dentalhygienikerin
+Integrationsfachkraft|soz|S|72 62 55 50 65 55|Integrationsbegleiter
+Bewährungshelfer/in|soz|S|80 72 72 58 70 65|Bewährungshilfe
+Streetworker/in|soz|S|85 62 65 50 62 60|Streetwork
+Erziehungswissenschaftler/in|soz|S|55 45 30 50 58 35|Pädagoge,Erziehungswissenschaft
+Fremdsprachenkorrespondent/in|buero|A|12 30 35 40 50 35|Fremdsprachensekretärin
+Kaufmann / Kauffrau für Verkehrsservice|fahrz|A|45 72 70 70 75 78|Bahnhofsservice,Servicemitarbeiter Bahn
+Netzwerkadministrator/in|it|A|50 70 62 62 68 60|Netzwerk
+Embedded-Software-Entwickler/in|it|S|40 65 55 65 65 48|Embedded Systems
+Robotik-Ingenieur/in|ing|S|58 75 62 68 70 55|Robotik,Robotiker
+Visual Merchandiser/in|handel|Q|50 40 40 42 52 45|Schaufenstergestalter,Gestalter für visuelles Marketing
+Lagerleiter/in|log|W|48 70 65 58 75 65|Lagerleitung
+Luftverkehrskaufmann / Luftverkehrskauffrau|fahrz|A|32 55 55 52 62 58|Luftverkehr
+Flugzeugabfertiger/in / Vorfeldmitarbeiter/in|fahrz|H|45 65 60 55 65 80|Bodenpersonal,Flughafen
+Luftsicherheitsassistent/in|sich|Q|42 70 65 65 70 80|Flughafensicherheit,Luftsicherheit
+Fachmann / Fachfrau für Restaurants und Veranstaltungsgastronomie|gast|A|55 75 70 52 65 85|Veranstaltungsgastronomie
+Fachkraft Küche|gast|A|58 82 72 55 70 90|Küchenfachkraft
+Montierer/in|pro|H|22 55 40 45 62 70|Montage,Montagehelfer
+Elektrogerätemontierer/in|pro|H|20 50 40 42 60 65|
+Reifen- und Vulkanisationsmechaniker/in|met|A|58 68 72 52 70 78|Reifenmonteur
+Fahrzeugaufbereiter/in|dienst|Q|50 60 55 48 60 75|Autopfleger
+Chemisch-technische/r Assistent/in|nat|A|35 55 62 45 65 60|CTA
+Umweltschutztechnische/r Assistent/in|nat|A|42 58 62 55 65 60|UTA
+Kameramann / Kamerafrau|medien|A|45 42 25 42 50 32|Kameramann
+Animator/in / 3D-Artist|medien|S|15 32 15 40 48 20|3D-Animator,3D-Designer,Motion Designer
+Sounddesigner/in|medien|Q|25 35 20 40 48 25|Sounddesign
+Sprecher/in (Synchron, Hörbuch)|medien|Q|15 30 20 40 48 22|Synchronsprecher,Sprecher
+Moderator/in|medien|Q|35 30 10 40 48 12|Radiomoderator,Moderatorin
+Lektor/in|medien|S|20 30 35 40 50 28|Lektorat
+Patentanwalt / Patentanwältin|recht|S|52 72 75 60 72 50|Patentanwalt
+Steuerfachwirt/in|fin|W|38 72 68 60 75 65|Steuerfachwirt
+Gerichtsvollzieher/in|oed|D|62 80 80 62 82 75|Gerichtsvollzieher
+Lebensmittelkontrolleur/in|oed|W|65 72 78 62 78 68|Lebensmittelkontrolle
+Sachbearbeiter/in Bauamt|oed|Q|42 75 72 68 82 70|Bauamt
+Landschaftsarchitekt/in|gruen|S|58 68 55 65 70 55|Landschaftsarchitektur
+Gärtnermeister/in|gruen|W|70 82 82 68 80 78|Gärtnermeister
+Pflanzentechnologe / Pflanzentechnologin|gruen|A|48 55 72 55 65 65|Pflanzentechnologie
+Revierjäger/in|tier|A|75 38 55 45 55 40|Berufsjäger
+Glas- und Fassadenreiniger/in|dienst|A|55 70 72 55 70 80|Fensterputzer,Glasreiniger
+Concierge|dienst|Q|55 52 50 50 60 62|Pförtner,Portier
+Barbier/in|koerper|Q|85 65 55 50 60 72|Barbier,Barber
+Wellnesstherapeut/in|koerper|Q|78 50 45 45 60 55|Wellness,Spa
+Sporttherapeut/in|sport|S|80 72 68 58 82 70|Bewegungstherapeut
+Tanzlehrer/in|sport|Q|78 40 35 42 52 40|Tanzschule
+Schwimmlehrer/in|sport|Q|85 75 72 52 62 75|Schwimmtrainer
+Wirtschaftsfachwirt/in|wirt|W|35 52 45 45 62 50|Wirtschaftsfachwirt
+Industriefachwirt/in|wirt|W|35 52 50 45 62 50|Industriefachwirt
+Betriebswirt/in im Handwerk|wirt|W|55 72 75 58 80 65|Handwerksmeister Betriebswirt
+Assistent/in im Marketing|mkt|Q|15 35 25 38 50 35|Marketingassistent
+Rangierer/in (Eisenbahner/in Zugbildung)|fahrz|A|45 75 75 72 80 82|Rangierlokführer
+Seilbahnfachkraft|fahrz|A|62 62 75 55 68 75|Seilbahner
+Elektroniker/in Maschinen und Antriebstechnik|ele|A|62 78 80 65 78 80|Elektromaschinenbauer
+Industrietechnologe / Industrietechnologin|ele|A|50 65 70 55 70 65|
+Hochbaufacharbeiter/in|bau|A|68 80 82 70 80 88|Hochbau
+Ausbaufacharbeiter/in|bau|A|60 75 80 65 78 85|Ausbau
+Brandschutzfachkraft|sich|W|65 78 80 70 78 72|Brandschutzbeauftragter
+Notfallmediziner/in / Anästhesist/in|med|S|78 88 82 70 88 78|Anästhesist,Notarzt
+Augenarzt / Augenärztin|med|S|62 88 82 68 92 75|Augenheilkunde
+Kinderarzt / Kinderärztin|med|S|82 90 82 68 75 80|Pädiater,Kinderarzt
+Zahnarzthelfer/in (Abrechnung)|med|Q|30 62 60 60 70 62|Praxismanagerin,Abrechnungskraft
+Fachkraft für Möbel-, Küchen- und Umzugsservice|log|A|60 65 70 55 68 80|Küchenmonteur,Möbelmonteur

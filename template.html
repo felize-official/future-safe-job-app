@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Future Safe Job – Hat dein Beruf eine Zukunft? | Felize</title>
+<meta name="description" content="Prüfe rund 500 Berufe gegen KI, Arbeitsmarkt, Wirtschaft und Demografie und finde Berufe, die zu dir passen. Kostenlos, ohne Anmeldung, ohne Cookies.">
+<meta name="robots" content="index,follow">
+<style>
+@font-face{font-family:MrBanks;src:url(https://cdn.prod.website-files.com/6127830af4962c721fcb1108/612783a828ca2384da805d16_MrBanks-ExtraBold.woff) format("woff");font-weight:700 900;font-display:swap}
+@font-face{font-family:MrBanks;src:url(https://cdn.prod.website-files.com/6127830af4962c721fcb1108/612783a862f49cef1b93ff56_MrBanks-Medium.woff) format("woff");font-weight:400 600;font-display:swap}
+@font-face{font-family:Manrope;src:local("Manrope")}
+:root{
+  --dark:#111117; --dark80:rgba(17,17,23,.8); --dark60:rgba(17,17,23,.6); --dark10:rgba(17,17,23,.1);
+  --light:#edf2f5; --white:#fff; --grey:#46474c; --line:rgba(17,17,23,.12);
+  --rot:#e5484d; --orange:#fc902b; --gruen:#1fe29c;
+  --rot-t:#b4232a; --orange-t:#a85400; --gruen-t:#0a7a52;
+  --rot-bg:#fbe4e5; --orange-bg:#feeedd; --gruen-bg:#dcf8ee;
+  --accent:#a2bf31;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--light);color:var(--dark);font-family:Manrope,"Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:1.55;letter-spacing:.2px;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button,input{font:inherit;color:inherit;letter-spacing:inherit}
+a{color:inherit}
+.wrap{max-width:820px;margin:0 auto;padding:24px 18px 48px}
+h1,h2,h3,.mb{font-family:MrBanks,Georgia,serif;font-weight:800;letter-spacing:0}
+h1{font-size:clamp(34px,6.5vw,54px);line-height:1.05;margin:4px 0 14px}
+h2{font-size:clamp(24px,4.5vw,32px);line-height:1.15;margin:0 0 8px}
+h3{font-family:Manrope,Arial,sans-serif;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px;color:var(--dark60);margin:0 0 12px}
+p{margin:0 0 12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
+.brand{display:flex;align-items:center;gap:10px;font-family:MrBanks,Georgia,serif;font-weight:800;font-size:20px;background:none;border:0;padding:0;cursor:pointer}
+.mini{display:flex;flex-direction:column;gap:3px;background:var(--dark);padding:5px 6px;border-radius:9px}
+.mini i{width:8px;height:8px;border-radius:50%;display:block}
+.stand{font-size:12px;color:var(--dark60);text-align:right}
+.lead{font-size:17px;color:var(--grey);max-width:600px;margin-bottom:22px}
+.tabs{display:flex;gap:6px;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:5px;margin-bottom:16px;width:fit-content;max-width:100%}
+.tab{border:0;background:none;border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{background:var(--dark);color:var(--white)}
+.card{background:var(--white);border-radius:20px;padding:20px;border:1px solid var(--line)}
+.stack>*+*{margin-top:14px}
+.hidden{display:none!important}
+label.f{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
+.search{position:relative}
+.input{width:100%;border:1.5px solid var(--line);background:var(--light);border-radius:14px;padding:15px 16px;font-size:17px;outline:none}
+.input:focus{border-color:var(--dark);background:var(--white)}
+.sug{position:absolute;left:0;right:0;top:calc(100% + 6px);background:var(--white);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -20px rgba(17,17,23,.45);z-index:5;overflow:hidden;max-height:340px;overflow-y:auto}
+.sug button{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;background:none;padding:12px 16px;cursor:pointer;font-size:15px}
+.sug button:hover,.sug button.on{background:var(--light)}
+.sug small{color:var(--dark60);margin-left:auto;font-size:12px}
+.ex{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.ex button,.chip{border:1.5px solid var(--line);background:var(--white);border-radius:999px;padding:7px 12px;font-size:14px;font-weight:600;cursor:pointer}
+.chip.on{background:var(--dark);color:var(--white);border-color:var(--dark)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 22px;font-weight:800;font-size:15px;cursor:pointer;background:var(--dark);color:var(--white);text-decoration:none}
+.btn.full{width:100%}
+.btn.ghost{background:transparent;color:var(--dark);border:1.5px solid var(--line)}
+.btn.sm{padding:9px 14px;font-size:13px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;vertical-align:middle;margin-right:6px;flex:0 0 auto}
+.b-gruen{background:var(--gruen)}.b-orange{background:var(--orange)}.b-rot{background:var(--rot)}
+.t-gruen{color:var(--gruen-t)}.t-orange{color:var(--orange-t)}.t-rot{color:var(--rot-t)}
+.legend{display:grid;gap:10px;font-size:15px}
+.light{display:flex;flex-direction:column;gap:9px;background:var(--dark);padding:11px;border-radius:20px;flex:0 0 auto}
+.light i{width:44px;height:44px;border-radius:50%;background:#2a2b33;display:block}
+.light.gruen i:nth-child(3){background:var(--gruen);box-shadow:0 0 22px 3px rgba(31,226,156,.6)}
+.light.orange i:nth-child(2){background:var(--orange);box-shadow:0 0 22px 3px rgba(252,144,43,.6)}
+.light.rot i:nth-child(1){background:var(--rot);box-shadow:0 0 22px 3px rgba(229,72,77,.6)}
+.verdict{display:flex;gap:18px;align-items:flex-start;border-radius:20px;padding:20px}
+.verdict.gruen{background:var(--gruen-bg)}.verdict.orange{background:var(--orange-bg)}.verdict.rot{background:var(--rot-bg)}
+.verdict .lab{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:1.4px}
+.verdict .job{font-family:Manrope,"Helvetica Neue",Arial,sans-serif;font-weight:800;letter-spacing:-.3px;font-size:clamp(26px,5vw,36px);line-height:1.08;margin:4px 0 8px;overflow-wrap:anywhere;hyphens:auto}
+.verdict p{margin:0;font-size:15.5px}
+.score{margin-top:10px;font-size:13px;font-weight:700;color:var(--dark80)}
+.score b{font-family:Manrope,"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:32px;color:var(--dark);margin-right:4px}
+@media(max-width:520px){.verdict{padding:16px;gap:14px}.light{padding:8px;gap:6px;border-radius:16px}.light i{width:32px;height:32px}}
+.hz{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hz div{background:var(--light);border-radius:14px;padding:12px 8px;text-align:center}
+.hz b{display:block;font-family:Manrope,"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:20px}
+.hz span{font-size:13px;font-weight:800}
+.fac+.fac{margin-top:16px}
+.fac .t{display:flex;justify-content:space-between;font-weight:800;font-size:15px}
+.bar{height:8px;border-radius:99px;background:var(--light);margin:7px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px}
+.fac p{margin:0;font-size:14.5px;color:var(--grey)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+ul.l{list-style:none;margin:0;padding:0}
+ul.l li{position:relative;padding:8px 0 8px 20px;font-size:15px;border-top:1px solid var(--line)}
+ul.l li:first-child{border-top:0;padding-top:0}
+ul.l li::before{content:"";position:absolute;left:1px;top:16px;width:8px;height:8px;border-radius:50%;background:var(--dark)}
+ul.l li:first-child::before{top:8px}
+ul.plus li::before{background:var(--gruen)}ul.minus li::before{background:var(--rot)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px;margin:0}
+.kv dt{font-weight:800}.kv dd{margin:0;color:var(--grey)}
+.lnks{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px}
+.lnk{font-size:14px;font-weight:800;text-decoration:none;border-bottom:1.5px solid currentColor}
+.alt{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.alt:first-of-type{border-top:0;padding-top:0}
+.alt .n{font-weight:800;overflow-wrap:anywhere}.alt p{margin:2px 0 0;font-size:14px;color:var(--grey)}
+.alt .btn{margin-left:auto}
+.sg{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--line)}
+.sg:first-child{border-top:0;padding-top:0}
+.sg .m{flex:0 0 56px;height:56px;border-radius:14px;background:var(--light);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:17px;line-height:1}
+.sg .m small{font-size:10px;color:var(--dark60);margin-top:3px;font-weight:700}
+.sg .n{font-family:Manrope,"Helvetica Neue",Arial,sans-serif;font-weight:800;font-size:19px;line-height:1.2;overflow-wrap:anywhere;hyphens:auto}
+.sg .meta{font-size:13px;color:var(--dark60);font-weight:700;margin:3px 0 6px}
+.sg p{font-size:14.5px;color:var(--grey);margin:0 0 10px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.stat{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:15px}
+.stat:first-child{border-top:0}
+.stat .r{width:22px;color:var(--dark60);font-weight:800}
+.stat button{border:0;background:none;padding:0;cursor:pointer;font-weight:700;text-align:left}
+.stat .c{margin-left:auto;color:var(--dark60);font-size:13px}
+.split{display:flex;height:12px;border-radius:99px;overflow:hidden;margin:6px 0 8px;background:var(--light)}
+.muted{color:var(--dark60);font-size:13px}
+details summary{cursor:pointer;font-weight:800}
+details ul{padding-left:18px;font-size:14px;color:var(--grey)}
+.foot{margin-top:26px;font-size:13px;color:var(--dark60)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--dark);color:var(--white);padding:10px 16px;border-radius:12px;font-weight:700;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.fade{animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <button class="brand" type="button" onclick="show('home')" aria-label="Zur Startansicht">
+      <span class="mini"><i class="b-rot"></i><i class="b-orange"></i><i class="b-gruen"></i></span>Future Safe Job
+    </button>
+    <div class="stand">Datenstand<br><b id="stand"></b></div>
+  </div>
+
+  <section id="v-home" class="fade">
+    <h1>Hat dein Beruf eine Zukunft?</h1>
+    <p class="lead">Rund 500 Berufe, geprüft gegen KI und Automatisierung, Arbeitsmarkt, Wirtschaftslage und Demografie in Deutschland. Ohne Anmeldung, ohne Cookies.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="check">Beruf prüfen</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="finder">Traumjob finden</button>
+    </div>
+
+    <div id="p-check" class="card stack">
+      <div>
+        <label class="f" for="q">Welchen Beruf willst du prüfen?</label>
+        <div class="search">
+          <input id="q" class="input" placeholder="z. B. Pflegefachkraft, Maler, Programmierer" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="sug">
+          <div id="sug" class="sug hidden" role="listbox"></div>
+        </div>
+        <div class="ex" id="ex"></div>
+      </div>
+      <div class="legend">
+        <div><span class="dot b-gruen"></span><b>Grün:</b> In den nächsten Jahren erstmal sicher.</div>
+        <div><span class="dot b-orange"></span><b>Orange:</b> Aufpassen. KI oder der Markt verändern den Beruf bald deutlich.</div>
+        <div><span class="dot b-rot"></span><b>Rot:</b> Schwierig. Viel Automatisierung, wenig Stellen oder sehr viele Bewerber.</div>
+      </div>
+    </div>
+
+    <div id="p-finder" class="card stack hidden">
+      <div><label class="f">Was machst du gern?</label><div class="chips" data-g="hobby"></div></div>
+      <div><label class="f">Was kannst du gut?</label><div class="chips" data-g="staerke"></div></div>
+      <div><label class="f">Was ist dir im Job wichtig?</label><div class="chips" data-g="wunsch"></div></div>
+      <div><label class="f">Dein Schulabschluss</label><div class="chips" data-g="schule"></div></div>
+      <button class="btn full" type="button" onclick="runFinder()">Passende Berufe zeigen</button>
+    </div>
+
+    <div id="statBox" class="card hidden" style="margin-top:16px">
+      <h3>Am häufigsten geprüft</h3>
+      <div id="statSplit"></div>
+      <div id="statList"></div>
+      <p class="muted" style="margin:10px 0 0">Gezählt wird nur, welcher Beruf geprüft wurde. Keine Cookies, keine IP-Adressen, keine Profile.</p>
+    </div>
+  </section>
+
+  <section id="v-result" class="hidden"></section>
+  <section id="v-finder" class="hidden"></section>
+
+  <section id="v-data" class="hidden">
+    <h2>Worauf die Ampel beruht</h2>
+    <div class="card stack">
+      <p>Jeder der rund 500 Berufe ist nach sechs Faktoren bewertet. Sie fließen gewichtet in den Zukunftsscore ein: KI und Automatisierung 30 %, Nachfrage 22 %, Konkurrenz 15 %, Einstiegschancen 13 %, Wirtschaft und Geopolitik 10 %, Demografie 10 %. Ab 67 Punkten ist die Ampel grün, ab 40 orange, darunter rot. Der Ausblick bis 2036 berücksichtigt, dass Automatisierung mit der Zeit mehr Aufgaben erreicht.</p>
+      <p>Grundlage ist dieses Lagebild (Stand <span class="standTxt"></span>):</p>
+      <ul class="l" id="lage"></ul>
+      <details>
+        <summary>Quellen</summary>
+        <ul id="quellen"></ul>
+      </details>
+      <p class="muted" style="margin:0">Die Bewertung ist eine begründete Einschätzung, keine Garantie. Für wichtige Entscheidungen lohnt zusätzlich ein Termin bei der Berufsberatung der Agentur für Arbeit.</p>
+    </div>
+    <button class="btn ghost" type="button" style="margin-top:14px" onclick="show('home')">Zurück</button>
+  </section>
+
+  <div class="foot">
+    <button class="lnk" type="button" style="background:none;border:0;padding:0;cursor:pointer" onclick="show('data')">Datenbasis und Methode</button>
+    · Ein Angebot von <a class="lnk" href="https://www.felize.com" target="_top">felize.com</a> · <a class="lnk" href="https://www.felize.com/datenschutzerklaerung" target="_top">Datenschutz</a>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const STAND="__STAND__";
+const API=(()=>{const v="__API__";if(v!=="AUTO")return v;if(location.protocol==="file:")return "";return location.pathname.replace(/\/$/,"")+"/api"})();
+const KAT=__KAT__;
+const RAW=__DATA__;
+const LAGE=__LAGE__;
+const QUELLEN=__QUELLEN__;
+
+const W=[.30,.22,.15,.10,.10,.13];
+const FN=["KI & Automatisierung","Nachfrage am Arbeitsmarkt","Konkurrenz & Bewerberdruck","Wirtschaft & Geopolitik","Demografie","Einstiegschancen heute"];
+const DIGITAL=new Set(["it","buero","fin","recht","medien","mkt","wirt","oed"]);
+const JOBS=RAW.map((r,i)=>{const s=Math.round(r[3].reduce((a,v,k)=>a+v*W[k],0));return {i,n:r[0],k:r[1],w:r[2],v:r[3],a:r[4],s}});
+const norm=t=>String(t).toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").replace(/\/in|\/r|\/e\b/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
+JOBS.forEach(j=>{j.keys=[j.n,...j.a].map(norm)});
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const amp=s=>s>=67?"gruen":s>=40?"orange":"rot";
+const AMP={gruen:"Grün",orange:"Orange",rot:"Rot"};
+const AMPL={gruen:"Grün · erstmal sicher",orange:"Orange · aufpassen",rot:"Rot · schwierig"};
+const col=v=>v>=67?"var(--gruen)":v>=40?"var(--orange)":"var(--rot)";
+const WEG={A:"Ausbildung, meist drei Jahre",S:"Studium",D:"Ausbildung oder duales Studium",W:"Weiterbildung nach Ausbildung und Berufserfahrung (z. B. Meister, Fachwirt, Techniker)",H:"Einstieg auch ohne Berufsausbildung möglich",Q:"Kein fester Ausbildungsweg, oft Quereinstieg"};
+const WEGK={A:"Ausbildung",S:"Studium",D:"Ausbildung / dual",W:"Weiterbildung",H:"ohne Ausbildung",Q:"Quereinstieg"};
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");setTimeout(()=>e.classList.remove("on"),1800)}
+document.querySelectorAll(".standTxt").forEach(e=>e.textContent=STAND);$("stand").textContent=STAND;
+$("lage").innerHTML=LAGE.map(l=>`<li>${esc(l)}</li>`).join("");
+$("quellen").innerHTML=QUELLEN.map(q=>`<li><a href="${esc(q[1])}" target="_blank" rel="noopener">${esc(q[0])}</a></li>`).join("");
+
+/* ---------- Ansichten ---------- */
+const VIEWS=["home","result","finder","data"];
+function show(v,noScroll){VIEWS.forEach(x=>$("v-"+x).classList.toggle("hidden",x!==v));const e=$("v-"+v);e.classList.remove("fade");void e.offsetWidth;e.classList.add("fade");if(!noScroll)try{e.scrollIntoView({behavior:"smooth",block:"start"})}catch(_){};if(v==="home")loadStats();resize()}
+document.querySelectorAll(".tab").forEach(t=>t.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x===t));$("p-check").classList.toggle("hidden",t.dataset.tab!=="check");$("p-finder").classList.toggle("hidden",t.dataset.tab!=="finder");resize()});
+
+/* ---------- Suche ---------- */
+function find(q){q=norm(q);if(q.length<2)return[];const out=[];for(const j of JOBS){let best=0;for(const k of j.keys){if(k===q)best=Math.max(best,100);else if(k.startsWith(q))best=Math.max(best,80);else if(k.split(" ").some(w=>w.startsWith(q)))best=Math.max(best,60);else if(k.includes(q))best=Math.max(best,40)}if(best)out.push([best,j])}return out.sort((a,b)=>b[0]-a[0]||a[1].n.length-b[1].n.length).slice(0,8).map(x=>x[1])}
+let sugSel=-1,sugList=[];
+const qi=$("q"),sug=$("sug");
+function renderSug(){if(!sugList.length){const q=qi.value.trim();if(q.length>=2){sug.innerHTML=`<div style="padding:12px 16px" class="muted">Diesen Beruf haben wir noch nicht in der Datenbank. Versuch eine andere Bezeichnung.</div>`;sug.classList.remove("hidden")}else sug.classList.add("hidden");qi.setAttribute("aria-expanded","false");return}
+sug.innerHTML=sugList.map((j,i)=>`<button type="button" role="option" class="${i===sugSel?"on":""}" data-i="${j.i}"><span class="dot b-${amp(j.s)}"></span>${esc(j.n)}<small>${esc(KAT[j.k][0])}</small></button>`).join("");sug.classList.remove("hidden");qi.setAttribute("aria-expanded","true");sug.querySelectorAll("button").forEach(b=>b.onmousedown=e=>{e.preventDefault();openJob(JOBS[+b.dataset.i])});resize()}
+qi.addEventListener("input",()=>{sugList=find(qi.value);sugSel=-1;renderSug()});
+qi.addEventListener("keydown",e=>{if(e.key==="ArrowDown"){sugSel=Math.min(sugSel+1,sugList.length-1);renderSug();e.preventDefault()}else if(e.key==="ArrowUp"){sugSel=Math.max(sugSel-1,0);renderSug();e.preventDefault()}else if(e.key==="Enter"){e.preventDefault();const j=sugList[sugSel>=0?sugSel:0];if(j)openJob(j)}else if(e.key==="Escape")sug.classList.add("hidden")});
+qi.addEventListener("blur",()=>setTimeout(()=>{sug.classList.add("hidden");resize()},150));
+["Pflegefachkraft","Maler/in und Lackierer/in","Softwareentwickler/in","Kfz-Mechatroniker/in","Kaufmann / Kauffrau für Büromanagement","Lehrer/in (Grundschule)","Grafikdesigner/in","Berufskraftfahrer/in (Lkw)"].forEach(n=>{const j=JOBS.find(x=>x.n===n);if(!j)return;const b=document.createElement("button");b.type="button";b.textContent=n.replace(/ \(.*\)/,"").replace(/\/in|\/r/g,"").replace(" / Kauffrau","");b.onclick=()=>openJob(j);$("ex").appendChild(b)});
+
+/* ---------- Bewertung ---------- */
+function band(v){return v>=67?2:v>=40?1:0}
+function facText(f,v,k){const b=band(v),dig=DIGITAL.has(k);
+const T=[
+ [dig?"Viele Aufgaben können KI-Programme schon heute weitgehend selbst erledigen.":"Maschinen, Roboter oder Software können einen großen Teil der Arbeit übernehmen.",
+  dig?"KI übernimmt einen Teil der Aufgaben, der Kern mit Abstimmung und Verantwortung bleibt vorerst beim Menschen.":"Erste Roboter und Assistenzsysteme gibt es, sie erledigen aber nur Teile der Arbeit.",
+  dig?"Die Kernaufgaben verlangen Verantwortung, Urteil oder persönlichen Kontakt, das übernimmt KI auf absehbare Zeit kaum.":"Wechselnde Einsatzorte, Handgeschick und Arbeit am Menschen sind für Maschinen auf absehbare Zeit schwer."],
+ ["Es gibt eher wenig Stellen, die Nachfrage sinkt.","Die Nachfrage ist stabil, aber nicht überall hoch.","Betriebe suchen deutlich mehr Leute, als es Bewerber gibt."],
+ ["Viele Bewerber kommen auf wenige Stellen, auch gut Ausgebildete gehen leer aus.","Um gute Stellen gibt es normale Konkurrenz.","Wenig Konkurrenz, viele Stellen bleiben unbesetzt."],
+ ["Die Branche steht unter Druck, etwa durch Industriekrise, Zölle, Sparkurs oder sinkende Budgets.","Der Beruf hängt an der Konjunktur, und die ist derzeit schwach.","Rückenwind durch Investitionen, etwa in Energie, Infrastruktur, Sicherheit oder Gesundheit."],
+ ["Die Demografie bringt hier kaum zusätzlichen Bedarf.","Rentenabgänge schaffen einige frei werdende Stellen.","Die alternde Gesellschaft und die Rentenwelle erhöhen den Bedarf deutlich."],
+ ["Der Einstieg ist heute schwer, viele Bewerber finden keinen Platz.","Mit guter Vorbereitung und Praktika ist der Einstieg realistisch.","Der Einstieg gelingt meist schnell, Betriebe bilden aus und stellen ein."]];
+return T[f][b]}
+function horizon(j){const r=100-j.v[0];return [j.s,Math.round(j.s-r*.12),Math.round(j.s-r*.25)]}
+function fazit(j){const a=amp(j.s),idx=[0,1,2,3,4,5];const best=idx.slice().sort((x,y)=>j.v[y]-j.v[x])[0],worst=idx.slice().sort((x,y)=>j.v[x]-j.v[y])[0];const h=horizon(j);
+let t={gruen:"Der Beruf steht heute gut da.",orange:"Der Beruf hat Zukunft, steht aber unter Druck.",rot:"Der Beruf hat es schwer."}[a];
+t+=` Am stärksten: ${FN[best]}. Am schwächsten: ${FN[worst]}.`;
+if(amp(h[2])!==a)t+=` Bis 2036 rutscht er voraussichtlich auf ${AMP[amp(h[2])]}, weil Automatisierung immer mehr Aufgaben erreicht.`;else if(a==="gruen")t+=" Auch langfristig sieht es gut aus.";
+return t}
+function alts(j){const pool=JOBS.filter(x=>x!==j&&x.s>j.s&&(x.k===j.k||shareTags(x.k,j.k)>=2));pool.sort((a,b)=>(b.k===j.k)-(a.k===j.k)||b.s-a.s);const out=[],seen=new Set();for(const x of pool){if(out.length>=3)break;out.push(x)}return out}
+function shareTags(a,b){const A=new Set(KAT[a][1].split(" "));return KAT[b][1].split(" ").filter(t=>A.has(t)).length}
+const L={ba:n=>"https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=1&was="+encodeURIComponent(clean(n)),az:n=>"https://www.arbeitsagentur.de/jobsuche/suche?angebotsart=4&was="+encodeURIComponent(clean(n)),bn:n=>"https://web.arbeitsagentur.de/berufenet/suche?suchbegriff="+encodeURIComponent(clean(n)),st:n=>"https://studienwahl.de/suche?q="+encodeURIComponent(clean(n))};
+function clean(n){return n.replace(/ \(.*?\)/g,"").split(" / ")[0].replace(/\/in|\/r/g,"").replace(/ und .*/,"").trim()}
+
+let current=null;
+function openJob(j,fromUrl){current=j;sug.classList.add("hidden");qi.value="";track(j);
+const a=amp(j.s),h=horizon(j),K=KAT[j.k],al=alts(j);
+$("v-result").innerHTML=`<div class="stack">
+<div class="verdict ${a}"><div class="light ${a}"><i></i><i></i><i></i></div><div>
+<div class="lab t-${a}">${AMPL[a]}</div><div class="job">${esc(j.n)}</div><p>${esc(fazit(j))}</p>
+<div class="score"><b>${j.s}</b>/ 100 Zukunftsscore · ${esc(K[0])}</div></div></div>
+<div class="card"><h3>Ausblick</h3><div class="hz">${["bis 2028","bis 2032","bis 2036"].map((y,i)=>{const x=amp(h[i]);return `<div><b>${y}</b><span class="t-${x}"><span class="dot b-${x}"></span>${AMP[x]}</span></div>`}).join("")}</div></div>
+<div class="card"><h3>Die sechs Faktoren</h3><p class="muted">Je höher der Wert, desto besser für die Zukunft des Berufs.</p>
+${j.v.map((v,f)=>`<div class="fac"><div class="t"><span>${FN[f]}</span><span>${v}</span></div><div class="bar"><i style="width:${v}%;background:${col(v)}"></i></div><p>${esc(facText(f,v,j.k))}</p></div>`).join("")}</div>
+<div class="two"><div class="card"><h3>Chancen im Bereich ${esc(K[0])}</h3><ul class="l plus">${K[2].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+<div class="card"><h3>Risiken</h3><ul class="l minus">${K[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>
+<div class="card"><h3>So machst du dich zukunftsfest</h3><ul class="l">${K[4].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+<div class="card"><h3>Weg in den Beruf</h3><dl class="kv"><dt>Weg</dt><dd>${esc(WEG[j.w])}</dd>${j.a.length?`<dt>Auch</dt><dd>${esc(j.a.slice(0,4).join(", "))}</dd>`:""}</dl>
+<div class="lnks"><a class="lnk" href="${L.ba(j.n)}" target="_blank" rel="noopener">Offene Stellen ↗</a>${"ADWH".includes(j.w)?`<a class="lnk" href="${L.az(j.n)}" target="_blank" rel="noopener">Ausbildungsplätze ↗</a>`:""}${"SD".includes(j.w)?`<a class="lnk" href="${L.st(j.n)}" target="_blank" rel="noopener">Studiengänge ↗</a>`:""}<a class="lnk" href="${L.bn(j.n)}" target="_blank" rel="noopener">Berufsinfos und Gehalt (BERUFENET) ↗</a></div>
+<p class="muted" style="margin:10px 0 0">Die Links führen zu den Suchen der Bundesagentur für Arbeit und von studienwahl.de.</p></div>
+${al.length?`<div class="card"><h3>Ähnliche Berufe mit besseren Aussichten</h3>${al.map(x=>`<div class="alt"><span class="dot b-${amp(x.s)}"></span><div><div class="n">${esc(x.n)}</div><p>${AMP[amp(x.s)]} · ${x.s} Punkte · ${esc(WEGK[x.w])}</p></div><button class="btn ghost sm" type="button" data-j="${x.i}">Prüfen</button></div>`).join("")}</div>`:""}
+<div class="actions"><button class="btn" type="button" id="shareBtn">Ergebnis teilen</button><button class="btn ghost" type="button" onclick="show('home')">Anderen Beruf prüfen</button></div>
+<p class="muted">Datenstand ${esc(STAND)} · <button class="lnk" type="button" style="background:none;border:0;padding:0;cursor:pointer;font-size:13px" onclick="show('data')">Wie die Bewertung entsteht</button></p></div>`;
+$("v-result").querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>openJob(JOBS[+b.dataset.j]));
+$("shareBtn").onclick=()=>share(j);
+show("result",fromUrl);}
+
+function share(j){const url="https://www.felize.com/future-safe-job?beruf="+encodeURIComponent(j.n);const text=`${j.n}: ${AMP[amp(j.s)]}, ${j.s}/100 Zukunftsscore bei Future Safe Job`;
+if(navigator.share){navigator.share({title:"Future Safe Job",text,url}).catch(()=>{})}else{navigator.clipboard.writeText(text+" "+url).then(()=>toast("Link kopiert"),()=>toast("Kopieren nicht möglich"))}}
+
+/* ---------- Finder ---------- */
+const G={
+ hobby:[["Gaming","it kreativ"],["Sport","bewegung"],["Musik","kreativ"],["Kochen & Backen","lebensmittel kreativ"],["Zeichnen & Design","kreativ"],["Basteln & Bauen","handwerk technik"],["Programmieren","it zahlen"],["Lesen & Schreiben","sprache"],["Natur","natur draussen"],["Tiere","tiere"],["Reisen","reisen"],["Videos & Social Media","kreativ it"],["Autos & Technik","technik fahren"],["Garten","natur draussen handwerk"],["Mode & Styling","kreativ verkauf"]],
+ staerke:[["Mathe & Logik","zahlen"],["Sprachen","sprache"],["Reden & Erklären","menschen verkauf sprache"],["Organisieren","organisation buero"],["Kreativität","kreativ"],["Handwerkliches Geschick","handwerk"],["Einfühlungsvermögen","helfen menschen"],["Führen","fuehrung"],["Körperliche Fitness","bewegung"],["Technikverständnis","technik"],["Naturwissenschaften","forschung"],["Ruhe in Stresssituationen","sicherheit helfen"]],
+ wunsch:[["Draußen arbeiten","draussen"],["Mit Menschen","menschen"],["Anderen helfen","helfen"],["Kreativ sein","kreativ"],["Unterwegs sein","fahren reisen"],["Wenig Schreibtisch","bewegung handwerk draussen"],["Am Computer","it buero"],["Verantwortung","fuehrung sicherheit"],["Mit Tieren","tiere"],["Sicherer Job","SAFE"]],
+ schule:[["Noch in der Schule","x"],["Hauptschulabschluss","haupt"],["Mittlere Reife","mittel"],["Abitur / Fachabitur","abi"],["Ausbildung abgeschlossen","ausb"],["Studium abgeschlossen","stud"]]};
+const SEL={hobby:new Set(),staerke:new Set(),wunsch:new Set(),schule:new Set()};
+document.querySelectorAll(".chips[data-g]").forEach(box=>{const g=box.dataset.g;G[g].forEach(([t,tags])=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=t;b.setAttribute("aria-pressed","false");b.onclick=()=>{if(g==="schule"){SEL.schule.clear();box.querySelectorAll(".chip").forEach(x=>{x.classList.remove("on");x.setAttribute("aria-pressed","false")})}if(SEL[g].has(tags)&&g!=="schule"){SEL[g].delete(tags);b.classList.remove("on");b.setAttribute("aria-pressed","false")}else{SEL[g].add(tags);b.classList.add("on");b.setAttribute("aria-pressed","true")}};box.appendChild(b)})});
+function runFinder(){const want={};let safe=false;["hobby","staerke","wunsch"].forEach(g=>SEL[g].forEach(tags=>tags.split(" ").forEach(t=>{if(t==="SAFE")safe=true;else want[t]=(want[t]||0)+1})));
+if(Object.keys(want).length<2){toast("Wähl mindestens zwei Punkte aus");return}
+const sch=[...SEL.schule][0]||"abi";const noStudy=sch==="haupt"||sch==="mittel"||sch==="x";
+const tot=Object.values(want).reduce((a,b)=>a+b,0);
+const res=JOBS.map(j=>{const tags=KAT[j.k][1].split(" ");let m=0;tags.forEach(t=>{if(want[t])m+=want[t]});let match=Math.min(100,Math.round(m/tot*115));if(noStudy&&j.w==="S")match=Math.round(match*.55);if(j.w==="W"&&(sch==="x"))match=Math.round(match*.7);const fit=match*(safe?.5:.62)+j.s*(safe?.5:.38);return {j,match,fit}}).filter(x=>x.match>=35).sort((a,b)=>b.fit-a.fit);
+const out=[],per={};for(const r of res){if((per[r.j.k]||0)>=2)continue;per[r.j.k]=(per[r.j.k]||0)+1;out.push(r);if(out.length>=8)break}
+$("v-finder").innerHTML=`<h2>Diese Berufe passen zu dir</h2><p class="lead" style="margin-bottom:16px">Sortiert nach Passung und Zukunftsaussichten.${noStudy?" Studienberufe sind wegen deines Abschlusses weiter hinten, viele erreichst du aber über Ausbildung und Weiterbildung.":""}</p>
+<div class="card">${out.length?out.map(r=>{const a=amp(r.j.s);return `<div class="sg"><div class="m">${r.match}<small>% Match</small></div><div style="flex:1;min-width:0"><div class="n">${esc(r.j.n)}</div><div class="meta">${esc(WEGK[r.j.w])} · <span class="t-${a}"><span class="dot b-${a}"></span>${AMP[a]}</span> · ${esc(KAT[r.j.k][0])}</div><button class="btn sm" type="button" data-j="${r.j.i}">Zukunft genau ansehen</button></div></div>`}).join(""):`<p>Keine eindeutigen Treffer. Wähl ein paar Punkte mehr aus.</p>`}</div>
+<div class="actions" style="margin-top:14px"><button class="btn ghost" type="button" onclick="show('home')">Auswahl ändern</button></div>`;
+$("v-finder").querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>openJob(JOBS[+b.dataset.j]));show("finder")}
+
+/* ---------- Anonyme Statistik ---------- */
+const counted=new Set();
+function track(j){if(!API||counted.has(j.n))return;counted.add(j.n);try{fetch(API+"/hit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({j:j.n}),keepalive:true,credentials:"omit"}).catch(()=>{})}catch(_){}}
+let statT=0;
+function loadStats(){if(!API||Date.now()-statT<30000)return;statT=Date.now();fetch(API+"/top",{credentials:"omit"}).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.counts||d.total<20)return;
+const byName=new Map(JOBS.map(j=>[j.n,j]));const am={gruen:0,orange:0,rot:0};const top=[];
+d.counts.forEach(x=>{const j=byName.get(x.n);if(!j)return;am[amp(j.s)]+=x.c;if(top.length<10)top.push([j,x.c])});
+const tot=am.gruen+am.orange+am.rot||1;const since=d.since?d.since.split("-").reverse().join("."):"";
+$("statSplit").innerHTML=`<p class="muted" style="margin:0">${d.total.toLocaleString("de-DE")} Prüfungen${since?" seit "+esc(since):""}</p><div class="split">${["gruen","orange","rot"].map(a=>`<i style="width:${am[a]/tot*100}%;background:var(--${a})" title="${AMP[a]}"></i>`).join("")}</div><p class="muted" style="margin:0 0 8px">${["gruen","orange","rot"].map(a=>`${AMP[a]} ${Math.round(am[a]/tot*100)} %`).join(" · ")}</p>`;
+$("statList").innerHTML=top.map(([j,c],i)=>`<div class="stat"><span class="r">${i+1}</span><span class="dot b-${amp(j.s)}"></span><button type="button" data-j="${j.i}">${esc(j.n)}</button><span class="c">${c.toLocaleString("de-DE")}×</span></div>`).join("");
+$("statList").querySelectorAll("[data-j]").forEach(b=>b.onclick=()=>openJob(JOBS[+b.dataset.j]));$("statBox").classList.remove("hidden");resize()}).catch(()=>{})}
+
+/* ---------- Einbettung: Höhe an die Elternseite melden ---------- */
+function resize(){try{if(window.parent!==window)window.parent.postMessage({fsjHeight:document.documentElement.scrollHeight},"*")}catch(_){}}
+window.addEventListener("load",resize);new ResizeObserver(resize).observe(document.body);
+
+/* ---------- Start ---------- */
+(function(){const p=new URLSearchParams(location.search).get("beruf");if(p){const j=JOBS.find(x=>x.n===p)||find(p)[0];if(j){openJob(j,true);return}}loadStats()})();
+</script>
+</body>
+</html>
