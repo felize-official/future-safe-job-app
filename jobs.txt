@@ -187,7 +187,7 @@ Cloud-Engineer|it|S|45 72 58 62 65 52|DevOps,Cloud
 Data Scientist|it|S|35 60 40 52 60 35|Data Science,Datenanalyst
 Datenanalyst/in|it|S|28 52 40 50 58 38|Data Analyst,Datenanalyse
 KI-Ingenieur/in / Machine-Learning-Engineer|it|S|48 75 50 65 62 42|KI-Entwickler,Machine Learning,AI Engineer
-Webentwickler/in|it|Q|20 42 22 45 55 30|Webdesigner,Frontend-Entwickler,Webentwicklung
+Webentwickler/in|it|Q|20 42 22 45 55 30|Frontend-Entwickler,Webentwicklung
 App-Entwickler/in|it|Q|25 45 28 45 55 32|App Developer
 IT-Support / Helpdesk-Mitarbeiter/in|it|Q|18 45 35 45 55 48|Helpdesk,Support,IT-Support
 IT-Projektmanager/in|it|S|50 62 50 52 65 45|IT-Projektleiter,Scrum Master
@@ -196,7 +196,7 @@ Wirtschaftsinformatiker/in|it|S|40 65 50 55 65 50|Wirtschaftsinformatik
 Informatiker/in|it|S|40 62 40 55 62 42|Informatik
 Spieleentwickler/in|it|S|30 35 20 40 50 22|Game Developer,Spieleentwicklung
 Kaufmann / Kauffrau für IT-System-Management|it|A|35 58 52 52 62 55|IT-Systemkaufmann
-UX-Designer/in|it|S|32 48 35 45 55 32|UX,UI-Designer
+UX-Designer/in|it|S|32 48 35 45 55 32|UX,UX Design,User Experience Designer
 Testingenieur/in / Softwaretester/in|it|Q|22 45 40 45 55 40|Softwaretester,QA
 Datenbankadministrator/in|it|S|35 55 55 52 62 48|Datenbank
 Maschinenbauingenieur/in|ing|S|52 60 52 45 75 52|Maschinenbau,Maschinenbauer Ingenieur
@@ -300,7 +300,7 @@ Eventmanager/in|mkt|S|55 58 40 45 58 50|Eventmanagement,Veranstaltungskaufmann
 Kaufmann / Kauffrau für Tourismus und Freizeit|gast|A|30 52 45 50 60 55|Reiseverkehrskaufmann,Reisebüro
 Marktforscher/in|mkt|S|20 38 35 40 52 32|Marktforschung
 Werbetexter/in / Copywriter|medien|Q|12 30 20 38 45 20|Texter,Copywriter
-Grafikdesigner/in|medien|S|18 35 15 40 48 25|Grafiker,Grafikdesigner,Kommunikationsdesigner
+Grafikdesigner/in|medien|S|18 35 15 40 48 25|Grafiker,Grafikdesigner,Grafikdesign
 Mediengestalter/in Digital und Print|medien|A|18 38 25 40 50 35|Mediengestalter
 Mediengestalter/in Bild und Ton|medien|A|35 48 30 45 52 40|Cutter,Videoeditor
 Fotograf/in|medien|A|30 35 18 40 45 30|Fotograf
@@ -468,7 +468,7 @@ Fahrzeugaufbereiter/in|dienst|Q|50 60 55 48 60 75|Autopfleger
 Chemisch-technische/r Assistent/in|nat|A|35 55 62 45 65 60|CTA
 Umweltschutztechnische/r Assistent/in|nat|A|42 58 62 55 65 60|UTA
 Kameramann / Kamerafrau|medien|A|45 42 25 42 50 32|Kameramann
-Animator/in / 3D-Artist|medien|S|15 32 15 40 48 20|3D-Animator,3D-Designer,Motion Designer
+Animator/in / 3D-Artist|medien|S|15 32 15 40 48 20|3D-Animator,3D-Designer,3D-Artist
 Sounddesigner/in|medien|Q|25 35 20 40 48 25|Sounddesign
 Sprecher/in (Synchron, Hörbuch)|medien|Q|15 30 20 40 48 22|Synchronsprecher,Sprecher
 Moderator/in|medien|Q|35 30 10 40 48 12|Radiomoderator,Moderatorin
@@ -505,3 +505,41 @@ Augenarzt / Augenärztin|med|S|62 88 82 68 92 75|Augenheilkunde
 Kinderarzt / Kinderärztin|med|S|82 90 82 68 75 80|Pädiater,Kinderarzt
 Zahnarzthelfer/in (Abrechnung)|med|Q|30 62 60 60 70 62|Praxismanagerin,Abrechnungskraft
 Fachkraft für Möbel-, Küchen- und Umzugsservice|log|A|60 65 70 55 68 80|Küchenmonteur,Möbelmonteur
+Interface-Designer/in (UI-Designer/in)|it|S|25 45 30 45 55 30|UI-Designer,Interface Designer,Interfacedesign,UI Design,App-Designer
+Digital-Produktdesigner/in (Product Designer)|it|S|35 50 35 45 55 32|Product Designer,Digital Product Designer
+UX-Researcher/in|it|S|45 48 40 45 55 30|UX Research,User Researcher,Nutzerforschung
+UX-Writer/in / Content Designer/in|it|Q|18 35 30 42 50 25|UX Writing,Content Designer,Microcopy
+Service-Designer/in|medien|S|50 45 40 45 55 30|Service Design
+Conversational Designer/in|it|Q|30 45 40 45 55 30|Conversation Designer,Chatbot-Designer
+Webdesigner/in|medien|W|15 35 15 40 48 28|Webdesigner,Webdesign,Website-Designer
+Kommunikationsdesigner/in|medien|S|22 38 18 40 48 28|Kommunikationsdesign,Kommunikationsdesigner,Visuelle Kommunikation,Visual Designer
+Mediendesigner/in|medien|S|20 38 20 40 48 28|Mediendesign,Digital Designer
+Brand-Designer/in (Corporate Design)|medien|S|28 38 20 40 48 25|Corporate Designer,Markendesigner,Branding,Logo-Designer
+Art Director|medien|W|40 40 25 40 50 22|Art Direktor,Artdirector,Creative Director,Kreativdirektor
+Motion Designer/in|medien|Q|25 38 20 40 48 25|Motion Designer,Motion Design,Motion Graphics
+Infografiker/in / Datenvisualisierer/in|medien|S|25 40 30 42 50 28|Infografik,Datenvisualisierung,Data Visualization,Informationsdesigner
+Packaging-Designer/in (Verpackungsdesign)|medien|S|30 38 25 40 48 25|Verpackungsdesigner,Verpackungsdesign
+Typograf/in / Schriftgestalter/in|medien|S|22 25 15 38 45 15|Typografie,Schriftdesigner,Type Designer
+Fotodesigner/in|medien|S|25 32 15 40 45 22|Fotodesign
+Comiczeichner/in / Storyboard-Artist|medien|Q|20 25 8 38 45 12|Comic,Storyboarder,Storyboard,Comiczeichner
+3D-Visualisierer/in (Architektur und Produkt)|medien|Q|25 40 25 42 50 28|3D-Visualisierung,Architekturvisualisierung,Rendering
+Game-Designer/in|it|S|32 32 15 40 48 18|Game Design,Spieledesigner,Level-Designer
+Industriedesigner/in|medien|S|45 45 30 45 55 28|Industriedesign,Produktdesigner,Produktgestalter
+Automobildesigner/in|medien|S|42 40 20 38 50 15|Car Designer,Fahrzeugdesigner,Transportation Design
+Möbeldesigner/in|medien|S|50 35 25 40 48 25|Möbeldesign
+Textildesigner/in|medien|S|38 30 20 38 45 22|Textildesign,Stoffdesigner
+Schmuckdesigner/in|medien|S|55 30 20 38 45 22|Schmuckdesign
+Kostümbildner/in|medien|S|65 30 15 40 48 15|Kostümbild,Kostümdesign
+Bühnenbildner/in / Szenenbildner/in|medien|S|62 30 15 40 48 15|Bühnenbild,Szenenbildner,Szenenbild
+Messe- und Ausstellungsgestalter/in|medien|A|55 45 40 42 55 45|Messebauer,Ausstellungsdesigner,Ausstellungsgestaltung,Fachkraft für Veranstaltungs- und Messebau
+Lichtdesigner/in|medien|Q|62 48 35 45 55 32|Lichtdesign,Lichtplaner
+Gestaltungstechnische/r Assistent/in|medien|A|18 30 25 40 45 30|GTA,Gestaltungstechnischer Assistent
+KI-Trainer/in / Data Annotator/in|it|Q|10 45 30 45 50 45|Data Annotator,KI-Trainer,AI Trainer,Datenannotation
+Prompt Engineer / KI-Anwendungsentwickler/in|it|W|20 55 35 50 55 40|Prompt Engineer,Prompt Engineering,KI-Anwendungsentwickler
+KI-Manager/in / AI Product Manager|it|S|45 60 45 55 60 35|KI-Manager,AI Product Manager,KI-Beauftragter
+KI-Governance- und Compliance-Manager/in|recht|W|55 62 55 58 62 45|AI Governance,KI-Compliance,AI Act
+Data Engineer|it|S|40 65 50 58 62 45|Data Engineering,ETL-Entwickler
+Energieberater/in|bau|W|65 75 70 70 72 65|Energieberatung,Gebäudeenergieberater
+Servicetechniker/in Windenergie|ele|W|80 80 80 78 78 75|Windkraft,Windenergie,Windkrafttechniker
+Orthopädieschuhmacher/in|med|A|78 65 75 60 80 75|Orthopädieschuhtechniker
+Barista|gast|Q|60 48 35 42 52 70|Kaffeebar
